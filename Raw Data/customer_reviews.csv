@@ -1,0 +1,1201 @@
+ReviewID,CustomerID,ProductID,ReviewDate,Rating,ReviewText
+1,172,101,02-09-2025,4,Digital gold SIP is super easy to set up and track.
+2,277,104,01-11-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+3,856,101,12-09-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+4,740,101,30-06-2025,4,Customer support resolved my query quickly. Highly recommend!
+5,446,102,17-01-2025,4,Super fast UPI payments and clean interface!
+6,452,105,21-05-2025,5,Digital gold SIP is super easy to set up and track.
+7,14,101,20-06-2025,4,"Love the cashback rewards on my credit card, great app."
+8,396,102,01-03-2025,4,Digital gold SIP is super easy to set up and track.
+9,325,104,25-06-2025,4,"Love the cashback rewards on my credit card, great app."
+10,680,103,18-03-2025,3,"Average experience, took some time to understand the investment tab."
+11,412,104,31-03-2025,4,Customer support resolved my query quickly. Highly recommend!
+12,475,102,11-03-2025,5,Digital gold SIP is super easy to set up and track.
+13,278,101,10-08-2025,4,Super fast UPI payments and clean interface!
+14,793,103,23-02-2025,2,OTP delay during KYC verification made me give up.
+15,947,102,13-10-2025,4,Customer support resolved my query quickly. Highly recommend!
+16,243,105,11-03-2025,5,Customer support resolved my query quickly. Highly recommend!
+17,621,105,19-07-2025,2,App crashes when trying to link my bank account.
+18,259,104,29-11-2025,4,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+19,423,104,14-02-2025,1,App crashes when trying to link my bank account.
+20,510,103,25-11-2025,4,Customer support resolved my query quickly. Highly recommend!
+21,206,104,30-11-2025,5,"Love the cashback rewards on my credit card, great app."
+22,594,102,30-07-2025,2,OTP delay during KYC verification made me give up.
+23,5,104,17-01-2025,1,KYC  document  upload  failed  three  times!  Very  frustrating.
+24,439,104,27-05-2025,5,Super fast UPI payments and clean interface!
+25,445,101,26-05-2025,4,Super fast UPI payments and clean interface!
+26,878,101,04-01-2025,1,KYC document upload failed three times! Very frustrating.
+27,365,105,15-06-2025,3,"Good features overall, waiting for more cashback offers."
+28,255,101,28-01-2025,1,Customer support did not respond to my failed transaction ticket.
+29,875,104,08-03-2025,4,Digital gold SIP is super easy to set up and track.
+30,883,102,03-01-2025,5,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+31,732,102,24-06-2025,4,Customer support resolved my query quickly. Highly recommend!
+32,957,104,18-12-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+33,793,102,22-03-2025,1,Hidden charges on the credit line were not clearly explained.
+34,793,104,19-10-2025,5,Super fast UPI payments and clean interface!
+35,61,105,14-12-2025,4,Super fast UPI payments and clean interface!
+36,834,104,17-02-2025,2,App  crashes  when  trying  to  link  my  bank  account.
+37,151,103,18-01-2025,5,Digital gold SIP is super easy to set up and track.
+38,152,104,04-08-2025,5,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+39,853,105,27-11-2025,3,"Average experience, took some time to understand the investment tab."
+40,144,104,11-12-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+41,328,102,26-05-2025,4,Digital gold SIP is super easy to set up and track.
+42,270,101,11-02-2025,5,Super  fast  UPI  payments  and  clean  interface!
+43,383,105,30-06-2025,2,Customer support did not respond to my failed transaction ticket.
+44,511,103,03-07-2025,4,Customer support resolved my query quickly. Highly recommend!
+45,325,105,06-04-2025,1,KYC document upload failed three times! Very frustrating.
+46,903,103,25-03-2025,5,Customer support resolved my query quickly. Highly recommend!
+47,861,102,27-04-2025,1,KYC document upload failed three times! Very frustrating.
+48,965,103,29-04-2025,1,OTP delay during KYC verification made me give up.
+49,138,105,11-09-2025,4,"Love the cashback rewards on my credit card, great app."
+50,794,103,27-04-2025,2,OTP delay during KYC verification made me give up.
+51,317,103,14-12-2025,4,Digital gold SIP is super easy to set up and track.
+52,938,104,21-12-2025,4,"Love the cashback rewards on my credit card, great app."
+53,56,103,30-08-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+54,652,104,21-05-2025,5,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+55,889,105,19-04-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+56,815,101,29-07-2025,4,Super  fast  UPI  payments  and  clean  interface!
+57,611,105,15-08-2025,4,"Love the cashback rewards on my credit card, great app."
+58,629,105,26-03-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+59,652,103,09-03-2025,2,Customer  support  did  not  respond  to  my  failed  transaction  ticket.
+60,365,105,28-06-2025,5,Digital gold SIP is super easy to set up and track.
+61,52,102,26-05-2025,4,Super  fast  UPI  payments  and  clean  interface!
+62,659,103,29-08-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+63,786,105,14-05-2025,2,App crashes when trying to link my bank account.
+64,359,101,30-11-2025,2,OTP delay during KYC verification made me give up.
+65,942,103,21-05-2025,1,Hidden charges on the credit line were not clearly explained.
+66,527,101,01-08-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+67,752,102,30-10-2025,3,"Average experience, took some time to understand the investment tab."
+68,331,104,04-10-2025,5,"Love the cashback rewards on my credit card, great app."
+69,635,101,30-08-2025,2,KYC  document  upload  failed  three  times!  Very  frustrating.
+70,168,101,23-11-2025,1,KYC  document  upload  failed  three  times!  Very  frustrating.
+71,316,102,18-02-2025,5,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+72,263,103,11-09-2025,5,Customer support resolved my query quickly. Highly recommend!
+73,786,104,22-11-2025,5,Super fast UPI payments and clean interface!
+74,379,101,16-08-2025,1,App crashes when trying to link my bank account.
+75,739,101,23-11-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+76,223,102,16-08-2025,4,"Love the cashback rewards on my credit card, great app."
+77,895,102,08-03-2025,4,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+78,981,104,07-11-2025,4,"Love the cashback rewards on my credit card, great app."
+79,42,104,20-09-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+80,947,105,13-09-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+81,994,102,14-11-2025,4,Digital gold SIP is super easy to set up and track.
+82,200,104,17-10-2025,5,Customer support resolved my query quickly. Highly recommend!
+83,284,103,25-02-2025,5,Customer support resolved my query quickly. Highly recommend!
+84,230,105,05-07-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+85,170,104,17-03-2025,5,Super  fast  UPI  payments  and  clean  interface!
+86,823,103,23-02-2025,3,"Average experience, took some time to understand the investment tab."
+87,170,104,26-05-2025,4,Customer support resolved my query quickly. Highly recommend!
+88,506,101,04-07-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+89,210,101,28-11-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+90,682,102,25-11-2025,3,"Good features overall, waiting for more cashback offers."
+91,393,101,12-11-2025,5,Super fast UPI payments and clean interface!
+92,389,103,19-11-2025,1,KYC document upload failed three times! Very frustrating.
+93,822,101,23-01-2025,2,Customer support did not respond to my failed transaction ticket.
+94,679,105,16-10-2025,3,"Average experience, took some time to understand the investment tab."
+95,774,104,29-01-2025,5,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+96,129,103,27-04-2025,4,Super fast UPI payments and clean interface!
+97,805,104,09-04-2025,1,KYC document upload failed three times! Very frustrating.
+98,221,104,16-07-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+99,570,104,21-11-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+100,948,104,27-05-2025,4,Digital gold SIP is super easy to set up and track.
+101,184,104,21-09-2025,4,Digital gold SIP is super easy to set up and track.
+102,91,101,28-06-2025,2,App crashes when trying to link my bank account.
+103,212,105,09-09-2025,2,KYC document upload failed three times! Very frustrating.
+104,457,105,09-04-2025,5,"Love the cashback rewards on my credit card, great app."
+105,307,103,01-12-2025,4,Super fast UPI payments and clean interface!
+106,579,104,04-12-2025,3,"Average experience, took some time to understand the investment tab."
+107,996,104,01-04-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+108,7,105,14-03-2025,5,Digital gold SIP is super easy to set up and track.
+109,77,103,19-08-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+110,424,105,19-06-2025,1,Hidden  charges  on  the  credit  line  were  not  clearly  explained.
+111,691,101,05-10-2025,2,KYC document upload failed three times! Very frustrating.
+112,122,101,09-04-2025,1,Customer support did not respond to my failed transaction ticket.
+113,134,101,02-09-2025,3,"App works okay, though UI could be a bit faster."
+114,849,103,01-08-2025,4,Super fast UPI payments and clean interface!
+115,826,104,24-08-2025,4,Super fast UPI payments and clean interface!
+116,738,103,28-01-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+117,2,101,01-01-2025,5,Digital gold SIP is super easy to set up and track.
+118,351,104,13-07-2025,4,Digital gold SIP is super easy to set up and track.
+119,865,104,05-07-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+120,603,104,03-09-2025,5,Super fast UPI payments and clean interface!
+121,346,101,10-08-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+122,771,102,04-05-2025,2,Customer support did not respond to my failed transaction ticket.
+123,913,104,26-12-2025,2,App crashes when trying to link my bank account.
+124,652,101,03-08-2025,5,Digital gold SIP is super easy to set up and track.
+125,343,102,25-08-2025,2,KYC document upload failed three times! Very frustrating.
+126,795,103,26-03-2025,4,Super fast UPI payments and clean interface!
+127,727,105,05-02-2025,4,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+128,208,101,22-10-2025,5,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+129,889,101,03-09-2025,1,KYC document upload failed three times! Very frustrating.
+130,125,104,06-11-2025,1,Hidden charges on the credit line were not clearly explained.
+131,471,101,19-06-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+132,472,105,24-11-2025,5,Digital gold SIP is super easy to set up and track.
+133,442,102,23-02-2025,4,"Love the cashback rewards on my credit card, great app."
+134,34,105,15-11-2025,3,"App works okay, though UI could be a bit faster."
+135,278,105,04-08-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+136,884,105,23-04-2025,1,Hidden charges on the credit line were not clearly explained.
+137,319,104,20-08-2025,5,Customer support resolved my query quickly. Highly recommend!
+138,517,102,12-05-2025,5,Digital gold SIP is super easy to set up and track.
+139,413,105,20-07-2025,4,Digital gold SIP is super easy to set up and track.
+140,458,103,15-09-2025,2,OTP  delay  during  KYC  verification  made  me  give  up.
+141,799,101,19-10-2025,5,Super fast UPI payments and clean interface!
+142,264,104,20-06-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+143,832,102,21-04-2025,3,"App works okay, though UI could be a bit faster."
+144,90,101,17-06-2025,3,"Average experience, took some time to understand the investment tab."
+145,68,103,10-01-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+146,301,104,07-06-2025,5,Super fast UPI payments and clean interface!
+147,461,101,04-08-2025,5,Super fast UPI payments and clean interface!
+148,687,102,06-12-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+149,383,105,29-07-2025,4,Digital gold SIP is super easy to set up and track.
+150,88,102,02-03-2025,5,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+151,109,105,08-02-2025,5,Digital gold SIP is super easy to set up and track.
+152,823,101,14-01-2025,3,"Good features overall, waiting for more cashback offers."
+153,312,104,06-06-2025,3,"Good  features  overall,  waiting  for  more  cashback  offers."
+154,356,105,03-02-2025,3,"Average experience, took some time to understand the investment tab."
+155,632,103,21-03-2025,4,Customer support resolved my query quickly. Highly recommend!
+156,887,101,15-11-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+157,863,105,02-11-2025,1,Customer support did not respond to my failed transaction ticket.
+158,437,101,24-11-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+159,985,103,07-06-2025,5,Digital gold SIP is super easy to set up and track.
+160,437,104,19-02-2025,1,Hidden charges on the credit line were not clearly explained.
+161,856,105,23-05-2025,2,KYC document upload failed three times! Very frustrating.
+162,887,104,26-01-2025,4,Super fast UPI payments and clean interface!
+163,532,103,11-10-2025,2,KYC document upload failed three times! Very frustrating.
+164,664,104,06-09-2025,5,Customer support resolved my query quickly. Highly recommend!
+165,331,104,01-04-2025,3,"App  works  okay,  though  UI  could  be  a  bit  faster."
+166,61,102,12-02-2025,3,"Average experience, took some time to understand the investment tab."
+167,886,104,17-02-2025,4,Customer support resolved my query quickly. Highly recommend!
+168,446,102,19-03-2025,4,Customer support resolved my query quickly. Highly recommend!
+169,953,104,03-08-2025,3,"App works okay, though UI could be a bit faster."
+170,604,103,17-09-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+171,78,105,21-10-2025,1,KYC  document  upload  failed  three  times!  Very  frustrating.
+172,882,104,29-04-2025,2,Customer support did not respond to my failed transaction ticket.
+173,149,104,06-09-2025,4,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+174,336,105,06-06-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+175,177,102,12-11-2025,4,"Love the cashback rewards on my credit card, great app."
+176,271,102,22-12-2025,3,"Average experience, took some time to understand the investment tab."
+177,94,102,25-09-2025,4,Super  fast  UPI  payments  and  clean  interface!
+178,664,103,02-09-2025,4,"Love the cashback rewards on my credit card, great app."
+179,689,103,22-02-2025,2,Customer support did not respond to my failed transaction ticket.
+180,372,103,08-05-2025,2,OTP delay during KYC verification made me give up.
+181,15,105,21-04-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+182,328,102,13-06-2025,2,OTP  delay  during  KYC  verification  made  me  give  up.
+183,241,103,24-12-2025,2,OTP delay during KYC verification made me give up.
+184,817,104,22-10-2025,5,"Love the cashback rewards on my credit card, great app."
+185,170,105,04-01-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+186,13,104,30-12-2025,3,"Average experience, took some time to understand the investment tab."
+187,334,105,23-01-2025,5,"Love the cashback rewards on my credit card, great app."
+188,175,105,30-05-2025,1,Customer  support  did  not  respond  to  my  failed  transaction  ticket.
+189,389,102,07-07-2025,5,Customer support resolved my query quickly. Highly recommend!
+190,185,105,07-04-2025,5,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+191,439,102,19-11-2025,4,Customer support resolved my query quickly. Highly recommend!
+192,742,102,14-07-2025,1,KYC document upload failed three times! Very frustrating.
+193,552,102,13-12-2025,2,OTP delay during KYC verification made me give up.
+194,960,101,29-07-2025,5,"Love the cashback rewards on my credit card, great app."
+195,66,101,09-07-2025,2,OTP delay during KYC verification made me give up.
+196,461,101,21-04-2025,5,Super fast UPI payments and clean interface!
+197,896,103,16-08-2025,4,"Love the cashback rewards on my credit card, great app."
+198,872,105,18-09-2025,4,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+199,500,101,02-05-2025,5,Customer support resolved my query quickly. Highly recommend!
+200,484,101,26-09-2025,1,App  crashes  when  trying  to  link  my  bank  account.
+201,189,105,26-10-2025,4,Super fast UPI payments and clean interface!
+202,722,102,02-12-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+203,890,105,19-07-2025,5,"Love the cashback rewards on my credit card, great app."
+204,766,103,10-04-2025,5,Digital gold SIP is super easy to set up and track.
+205,399,103,28-05-2025,3,"App works okay, though UI could be a bit faster."
+206,950,104,21-03-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+207,988,102,24-05-2025,5,"Love the cashback rewards on my credit card, great app."
+208,820,102,29-10-2025,4,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+209,531,101,18-08-2025,1,Hidden  charges  on  the  credit  line  were  not  clearly  explained.
+210,747,104,19-10-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+211,270,103,08-02-2025,1,Hidden charges on the credit line were not clearly explained.
+212,542,102,23-09-2025,5,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+213,391,102,26-10-2025,4,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+214,711,102,06-09-2025,4,Digital gold SIP is super easy to set up and track.
+215,109,101,06-05-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+216,369,104,03-11-2025,3,"Average experience, took some time to understand the investment tab."
+217,935,102,11-06-2025,4,Customer support resolved my query quickly. Highly recommend!
+218,308,101,13-03-2025,2,OTP delay during KYC verification made me give up.
+219,560,105,26-10-2025,4,Super fast UPI payments and clean interface!
+220,966,105,21-09-2025,5,Customer support resolved my query quickly. Highly recommend!
+221,781,101,26-09-2025,1,KYC document upload failed three times! Very frustrating.
+222,290,105,31-03-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+223,27,102,31-07-2025,4,Customer support resolved my query quickly. Highly recommend!
+224,572,105,27-05-2025,3,"Good  features  overall,  waiting  for  more  cashback  offers."
+225,853,104,10-03-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+226,880,104,11-09-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+227,801,102,07-02-2025,5,Super fast UPI payments and clean interface!
+228,517,101,05-06-2025,2,App crashes when trying to link my bank account.
+229,48,105,29-08-2025,4,Digital gold SIP is super easy to set up and track.
+230,790,104,20-09-2025,5,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+231,569,101,12-10-2025,5,Super  fast  UPI  payments  and  clean  interface!
+232,539,104,23-05-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+233,977,102,23-02-2025,2,Hidden charges on the credit line were not clearly explained.
+234,709,104,08-06-2025,3,"App  works  okay,  though  UI  could  be  a  bit  faster."
+235,703,102,24-02-2025,2,Hidden charges on the credit line were not clearly explained.
+236,459,101,07-06-2025,2,OTP delay during KYC verification made me give up.
+237,506,103,27-09-2025,4,Super fast UPI payments and clean interface!
+238,546,103,09-11-2025,5,Super fast UPI payments and clean interface!
+239,25,103,01-03-2025,3,"App works okay, though UI could be a bit faster."
+240,172,104,15-02-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+241,589,103,26-04-2025,1,KYC  document  upload  failed  three  times!  Very  frustrating.
+242,921,101,24-08-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+243,66,102,23-07-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+244,557,101,08-02-2025,2,Hidden charges on the credit line were not clearly explained.
+245,181,101,17-10-2025,4,Customer support resolved my query quickly. Highly recommend!
+246,94,105,09-06-2025,1,App crashes when trying to link my bank account.
+247,397,101,27-12-2025,2,Hidden  charges  on  the  credit  line  were  not  clearly  explained.
+248,477,104,15-03-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+249,761,103,06-07-2025,1,Customer support did not respond to my failed transaction ticket.
+250,8,104,15-04-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+251,984,102,05-07-2025,1,Hidden charges on the credit line were not clearly explained.
+252,432,102,16-06-2025,5,Super fast UPI payments and clean interface!
+253,854,105,20-05-2025,3,"App works okay, though UI could be a bit faster."
+254,37,103,07-12-2025,1,App  crashes  when  trying  to  link  my  bank  account.
+255,227,102,16-01-2025,4,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+256,886,105,18-03-2025,3,"App works okay, though UI could be a bit faster."
+257,96,102,23-06-2025,4,Digital gold SIP is super easy to set up and track.
+258,245,102,16-10-2025,1,Hidden  charges  on  the  credit  line  were  not  clearly  explained.
+259,530,103,04-09-2025,3,"App works okay, though UI could be a bit faster."
+260,603,103,16-09-2025,1,KYC  document  upload  failed  three  times!  Very  frustrating.
+261,566,103,22-02-2025,3,"Average experience, took some time to understand the investment tab."
+262,370,101,17-02-2025,5,Digital gold SIP is super easy to set up and track.
+263,664,101,18-05-2025,3,"App works okay, though UI could be a bit faster."
+264,801,101,26-04-2025,4,"Love the cashback rewards on my credit card, great app."
+265,370,105,12-12-2025,5,"Love the cashback rewards on my credit card, great app."
+266,761,103,26-11-2025,2,KYC document upload failed three times! Very frustrating.
+267,782,105,11-01-2025,2,OTP  delay  during  KYC  verification  made  me  give  up.
+268,385,103,23-02-2025,4,Customer support resolved my query quickly. Highly recommend!
+269,8,104,09-01-2025,5,Super fast UPI payments and clean interface!
+270,785,103,17-01-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+271,761,105,24-03-2025,3,"Good features overall, waiting for more cashback offers."
+272,363,101,24-05-2025,4,Digital gold SIP is super easy to set up and track.
+273,678,102,11-12-2025,4,Customer support resolved my query quickly. Highly recommend!
+274,291,102,06-11-2025,4,"Love the cashback rewards on my credit card, great app."
+275,901,105,24-11-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+276,910,101,12-05-2025,5,Customer support resolved my query quickly. Highly recommend!
+277,83,101,27-04-2025,3,"Average experience, took some time to understand the investment tab."
+278,292,104,12-07-2025,5,Super fast UPI payments and clean interface!
+279,805,102,30-12-2025,5,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+280,929,105,13-08-2025,5,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+281,885,103,06-07-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+282,574,101,26-01-2025,2,Customer support did not respond to my failed transaction ticket.
+283,437,105,29-06-2025,3,"App works okay, though UI could be a bit faster."
+284,435,103,11-03-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+285,209,104,19-11-2025,1,Customer  support  did  not  respond  to  my  failed  transaction  ticket.
+286,534,102,14-05-2025,3,"Average experience, took some time to understand the investment tab."
+287,271,104,07-12-2025,3,"App  works  okay,  though  UI  could  be  a  bit  faster."
+288,203,104,04-01-2025,4,Super fast UPI payments and clean interface!
+289,804,104,07-01-2025,2,App  crashes  when  trying  to  link  my  bank  account.
+290,331,102,05-12-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+291,96,104,04-08-2025,2,OTP delay during KYC verification made me give up.
+292,930,105,27-06-2025,3,"App works okay, though UI could be a bit faster."
+293,273,101,19-02-2025,3,"Good features overall, waiting for more cashback offers."
+294,360,105,18-05-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+295,193,105,15-04-2025,2,Customer support did not respond to my failed transaction ticket.
+296,634,101,14-01-2025,5,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+297,600,104,30-11-2025,4,"Love the cashback rewards on my credit card, great app."
+298,112,102,01-02-2025,5,Digital gold SIP is super easy to set up and track.
+299,285,104,03-09-2025,3,"Good features overall, waiting for more cashback offers."
+300,365,104,28-03-2025,3,"App works okay, though UI could be a bit faster."
+301,944,103,30-01-2025,5,Super fast UPI payments and clean interface!
+302,907,103,07-05-2025,5,Customer support resolved my query quickly. Highly recommend!
+303,159,103,28-08-2025,5,Customer support resolved my query quickly. Highly recommend!
+304,175,105,10-08-2025,1,OTP delay during KYC verification made me give up.
+305,644,103,24-02-2025,3,"Average experience, took some time to understand the investment tab."
+306,157,103,16-12-2025,3,"App  works  okay,  though  UI  could  be  a  bit  faster."
+307,962,105,29-07-2025,3,"Average  experience,  took  some  time  to  understand  the  investment  tab."
+308,781,101,16-10-2025,5,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+309,358,102,29-09-2025,5,Customer support resolved my query quickly. Highly recommend!
+310,903,101,23-06-2025,2,Hidden charges on the credit line were not clearly explained.
+311,911,101,10-12-2025,4,Super  fast  UPI  payments  and  clean  interface!
+312,923,105,29-05-2025,1,Hidden charges on the credit line were not clearly explained.
+313,476,104,31-10-2025,2,KYC document upload failed three times! Very frustrating.
+314,663,101,09-01-2025,3,"Good features overall, waiting for more cashback offers."
+315,593,104,18-01-2025,4,Digital gold SIP is super easy to set up and track.
+316,934,103,28-06-2025,5,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+317,447,105,01-03-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+318,818,104,30-08-2025,2,App  crashes  when  trying  to  link  my  bank  account.
+319,791,103,10-07-2025,4,Digital gold SIP is super easy to set up and track.
+320,614,104,16-11-2025,2,Hidden  charges  on  the  credit  line  were  not  clearly  explained.
+321,419,102,26-03-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+322,271,102,08-09-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+323,650,105,10-02-2025,4,Super fast UPI payments and clean interface!
+324,416,103,16-12-2025,5,Super fast UPI payments and clean interface!
+325,272,101,17-12-2025,2,OTP  delay  during  KYC  verification  made  me  give  up.
+326,460,104,23-09-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+327,592,105,16-08-2025,3,"Average experience, took some time to understand the investment tab."
+328,657,104,18-01-2025,5,Super fast UPI payments and clean interface!
+329,483,101,23-03-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+330,439,102,15-08-2025,3,"Average  experience,  took  some  time  to  understand  the  investment  tab."
+331,256,105,24-01-2025,1,KYC document upload failed three times! Very frustrating.
+332,270,102,28-05-2025,1,App crashes when trying to link my bank account.
+333,494,101,12-08-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+334,67,101,27-05-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+335,210,103,25-08-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+336,320,101,24-05-2025,5,"Love the cashback rewards on my credit card, great app."
+337,813,104,06-06-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+338,101,104,20-09-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+339,413,102,31-08-2025,4,Super  fast  UPI  payments  and  clean  interface!
+340,890,105,06-11-2025,3,"Average  experience,  took  some  time  to  understand  the  investment  tab."
+341,128,103,08-10-2025,4,Digital gold SIP is super easy to set up and track.
+342,912,101,27-07-2025,3,"Good  features  overall,  waiting  for  more  cashback  offers."
+343,543,101,14-12-2025,5,"Love the cashback rewards on my credit card, great app."
+344,521,105,20-01-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+345,971,104,05-04-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+346,479,102,15-05-2025,4,Super fast UPI payments and clean interface!
+347,832,105,23-08-2025,2,Hidden charges on the credit line were not clearly explained.
+348,81,103,16-10-2025,2,KYC document upload failed three times! Very frustrating.
+349,195,104,10-03-2025,5,Customer support resolved my query quickly. Highly recommend!
+350,533,101,06-06-2025,3,"Average  experience,  took  some  time  to  understand  the  investment  tab."
+351,795,105,28-04-2025,3,"App works okay, though UI could be a bit faster."
+352,412,103,08-09-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+353,489,102,15-10-2025,4,Digital gold SIP is super easy to set up and track.
+354,99,102,30-04-2025,5,Digital gold SIP is super easy to set up and track.
+355,910,102,22-11-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+356,77,103,26-06-2025,5,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+357,705,105,01-10-2025,2,OTP  delay  during  KYC  verification  made  me  give  up.
+358,408,104,02-02-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+359,319,101,31-08-2025,5,Digital gold SIP is super easy to set up and track.
+360,159,105,10-09-2025,3,"App works okay, though UI could be a bit faster."
+361,424,103,29-09-2025,4,Super fast UPI payments and clean interface!
+362,32,102,28-10-2025,1,Hidden charges on the credit line were not clearly explained.
+363,178,105,19-09-2025,4,Digital gold SIP is super easy to set up and track.
+364,227,105,28-11-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+365,775,101,12-10-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+366,662,105,19-02-2025,3,"Average experience, took some time to understand the investment tab."
+367,608,103,06-05-2025,5,Digital gold SIP is super easy to set up and track.
+368,747,102,05-05-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+369,172,103,19-09-2025,4,Super fast UPI payments and clean interface!
+370,819,102,29-04-2025,5,Digital gold SIP is super easy to set up and track.
+371,31,101,14-12-2025,4,Digital gold SIP is super easy to set up and track.
+372,87,103,27-12-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+373,1,103,31-05-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+374,576,102,03-08-2025,2,Customer support did not respond to my failed transaction ticket.
+375,516,103,26-07-2025,2,Hidden charges on the credit line were not clearly explained.
+376,999,105,06-08-2025,5,Digital gold SIP is super easy to set up and track.
+377,823,102,20-08-2025,4,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+378,426,102,09-11-2025,5,"Love the cashback rewards on my credit card, great app."
+379,723,102,28-07-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+380,369,104,30-05-2025,1,Hidden charges on the credit line were not clearly explained.
+381,258,102,01-08-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+382,488,103,02-08-2025,5,Customer support resolved my query quickly. Highly recommend!
+383,227,103,04-09-2025,4,Digital gold SIP is super easy to set up and track.
+384,371,105,12-03-2025,4,"Love the cashback rewards on my credit card, great app."
+385,518,102,31-07-2025,1,Customer support did not respond to my failed transaction ticket.
+386,197,104,30-05-2025,3,"Average experience, took some time to understand the investment tab."
+387,195,105,13-07-2025,1,OTP delay during KYC verification made me give up.
+388,333,101,04-04-2025,3,"Good features overall, waiting for more cashback offers."
+389,64,102,03-03-2025,5,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+390,341,105,12-10-2025,4,Super fast UPI payments and clean interface!
+391,778,101,02-01-2025,5,Digital gold SIP is super easy to set up and track.
+392,214,102,29-10-2025,3,"App works okay, though UI could be a bit faster."
+393,521,101,05-06-2025,2,App  crashes  when  trying  to  link  my  bank  account.
+394,161,104,09-11-2025,5,Customer support resolved my query quickly. Highly recommend!
+395,525,104,13-06-2025,3,"App  works  okay,  though  UI  could  be  a  bit  faster."
+396,424,101,11-11-2025,5,Digital gold SIP is super easy to set up and track.
+397,4,104,15-09-2025,2,OTP delay during KYC verification made me give up.
+398,241,102,15-11-2025,3,"App works okay, though UI could be a bit faster."
+399,814,103,29-10-2025,3,"Good features overall, waiting for more cashback offers."
+400,68,104,11-07-2025,4,"Love the cashback rewards on my credit card, great app."
+401,309,105,13-07-2025,2,OTP delay during KYC verification made me give up.
+402,996,101,17-12-2025,5,Digital gold SIP is super easy to set up and track.
+403,773,101,24-06-2025,3,"Good features overall, waiting for more cashback offers."
+404,491,102,25-09-2025,5,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+405,586,104,04-01-2025,5,Digital gold SIP is super easy to set up and track.
+406,848,101,28-07-2025,5,Super fast UPI payments and clean interface!
+407,199,101,14-08-2025,3,"App works okay, though UI could be a bit faster."
+408,169,103,30-05-2025,4,Digital gold SIP is super easy to set up and track.
+409,720,105,16-02-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+410,778,104,14-11-2025,5,"Love the cashback rewards on my credit card, great app."
+411,868,103,15-05-2025,3,"App works okay, though UI could be a bit faster."
+412,196,103,03-04-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+413,892,105,07-10-2025,2,App crashes when trying to link my bank account.
+414,603,104,29-10-2025,4,Super fast UPI payments and clean interface!
+415,801,101,21-09-2025,4,"Love the cashback rewards on my credit card, great app."
+416,38,103,25-02-2025,3,"App  works  okay,  though  UI  could  be  a  bit  faster."
+417,229,103,27-09-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+418,822,104,03-03-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+419,628,101,26-03-2025,2,Customer  support  did  not  respond  to  my  failed  transaction  ticket.
+420,23,105,28-11-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+421,963,101,18-12-2025,2,OTP delay during KYC verification made me give up.
+422,871,103,19-06-2025,5,Customer support resolved my query quickly. Highly recommend!
+423,32,101,01-09-2025,2,Hidden charges on the credit line were not clearly explained.
+424,873,105,06-09-2025,2,OTP  delay  during  KYC  verification  made  me  give  up.
+425,657,102,03-08-2025,3,"Average experience, took some time to understand the investment tab."
+426,453,101,28-11-2025,4,Super fast UPI payments and clean interface!
+427,54,103,20-02-2025,2,Hidden charges on the credit line were not clearly explained.
+428,978,104,07-09-2025,4,Customer support resolved my query quickly. Highly recommend!
+429,660,102,07-03-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+430,616,104,03-09-2025,2,KYC document upload failed three times! Very frustrating.
+431,483,103,18-06-2025,5,Customer support resolved my query quickly. Highly recommend!
+432,829,102,16-01-2025,5,"Love the cashback rewards on my credit card, great app."
+433,687,101,25-03-2025,4,Customer support resolved my query quickly. Highly recommend!
+434,285,103,15-04-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+435,861,105,17-08-2025,4,"Love the cashback rewards on my credit card, great app."
+436,242,104,18-07-2025,4,Customer support resolved my query quickly. Highly recommend!
+437,862,105,06-11-2025,5,Digital gold SIP is super easy to set up and track.
+438,9,105,03-09-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+439,81,103,04-03-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+440,40,105,27-05-2025,4,"Love the cashback rewards on my credit card, great app."
+441,267,104,23-05-2025,2,KYC document upload failed three times! Very frustrating.
+442,371,103,20-05-2025,3,"App works okay, though UI could be a bit faster."
+443,422,101,01-02-2025,4,"Love the cashback rewards on my credit card, great app."
+444,665,102,09-10-2025,4,Super fast UPI payments and clean interface!
+445,93,105,06-05-2025,4,"Love the cashback rewards on my credit card, great app."
+446,8,102,18-08-2025,4,Customer support resolved my query quickly. Highly recommend!
+447,32,102,10-06-2025,4,Customer support resolved my query quickly. Highly recommend!
+448,118,101,14-10-2025,4,"Love the cashback rewards on my credit card, great app."
+449,492,104,01-01-2025,5,Digital gold SIP is super easy to set up and track.
+450,109,102,22-10-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+451,822,105,18-11-2025,2,App crashes when trying to link my bank account.
+452,972,104,10-11-2025,5,Digital gold SIP is super easy to set up and track.
+453,312,104,06-05-2025,1,Hidden charges on the credit line were not clearly explained.
+454,69,105,26-07-2025,2,Hidden charges on the credit line were not clearly explained.
+455,753,105,30-07-2025,1,OTP delay during KYC verification made me give up.
+456,784,105,20-07-2025,2,Customer  support  did  not  respond  to  my  failed  transaction  ticket.
+457,11,102,14-03-2025,5,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+458,702,105,22-09-2025,4,Super fast UPI payments and clean interface!
+459,413,104,07-07-2025,5,"Love the cashback rewards on my credit card, great app."
+460,464,101,10-06-2025,2,App crashes when trying to link my bank account.
+461,979,102,12-05-2025,5,"Love the cashback rewards on my credit card, great app."
+462,136,101,01-12-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+463,554,101,09-02-2025,5,Customer support resolved my query quickly. Highly recommend!
+464,919,103,17-09-2025,2,KYC document upload failed three times! Very frustrating.
+465,809,105,25-03-2025,5,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+466,395,103,14-01-2025,3,"Good features overall, waiting for more cashback offers."
+467,437,105,03-08-2025,4,Super fast UPI payments and clean interface!
+468,616,102,22-04-2025,2,App  crashes  when  trying  to  link  my  bank  account.
+469,308,101,20-05-2025,5,Super fast UPI payments and clean interface!
+470,653,104,17-06-2025,4,"Love the cashback rewards on my credit card, great app."
+471,149,104,05-08-2025,4,Super fast UPI payments and clean interface!
+472,179,104,18-08-2025,5,Customer support resolved my query quickly. Highly recommend!
+473,203,102,26-04-2025,2,App crashes when trying to link my bank account.
+474,862,105,09-06-2025,5,Super  fast  UPI  payments  and  clean  interface!
+475,275,103,14-06-2025,4,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+476,890,102,22-10-2025,5,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+477,425,103,03-02-2025,1,KYC document upload failed three times! Very frustrating.
+478,65,104,06-05-2025,4,Digital gold SIP is super easy to set up and track.
+479,144,102,11-05-2025,4,Digital gold SIP is super easy to set up and track.
+480,915,103,25-05-2025,4,Super  fast  UPI  payments  and  clean  interface!
+481,675,101,23-04-2025,5,Customer support resolved my query quickly. Highly recommend!
+482,422,104,12-12-2025,2,App crashes when trying to link my bank account.
+483,54,101,05-11-2025,5,Customer support resolved my query quickly. Highly recommend!
+484,723,105,05-11-2025,1,App crashes when trying to link my bank account.
+485,848,103,19-04-2025,3,"Average experience, took some time to understand the investment tab."
+486,185,103,19-11-2025,5,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+487,546,104,28-11-2025,1,Customer  support  did  not  respond  to  my  failed  transaction  ticket.
+488,777,102,17-09-2025,3,"Average experience, took some time to understand the investment tab."
+489,342,101,06-05-2025,5,"Love the cashback rewards on my credit card, great app."
+490,475,103,13-11-2025,1,App  crashes  when  trying  to  link  my  bank  account.
+491,716,105,12-03-2025,4,Super fast UPI payments and clean interface!
+492,688,103,18-05-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+493,61,104,12-11-2025,1,Hidden  charges  on  the  credit  line  were  not  clearly  explained.
+494,640,103,31-10-2025,4,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+495,245,101,29-04-2025,1,Customer support did not respond to my failed transaction ticket.
+496,317,102,02-11-2025,5,"Love the cashback rewards on my credit card, great app."
+497,777,102,08-10-2025,1,App crashes when trying to link my bank account.
+498,18,101,27-10-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+499,364,101,30-08-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+500,873,103,17-12-2025,2,KYC document upload failed three times! Very frustrating.
+501,246,103,21-11-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+502,764,105,23-03-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+503,339,103,30-12-2025,3,"Good features overall, waiting for more cashback offers."
+504,743,104,17-03-2025,5,"Love the cashback rewards on my credit card, great app."
+505,381,104,26-06-2025,5,Digital gold SIP is super easy to set up and track.
+506,225,102,01-11-2025,2,Customer support did not respond to my failed transaction ticket.
+507,213,101,16-01-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+508,553,105,18-09-2025,3,"Good features overall, waiting for more cashback offers."
+509,544,102,29-09-2025,5,Super fast UPI payments and clean interface!
+510,580,103,04-09-2025,2,Customer  support  did  not  respond  to  my  failed  transaction  ticket.
+511,457,105,12-04-2025,1,KYC document upload failed three times! Very frustrating.
+512,576,104,05-07-2025,4,Customer support resolved my query quickly. Highly recommend!
+513,697,105,30-05-2025,4,Super fast UPI payments and clean interface!
+514,772,103,24-06-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+515,696,104,24-11-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+516,459,101,01-10-2025,5,Customer support resolved my query quickly. Highly recommend!
+517,533,104,18-06-2025,1,Customer support did not respond to my failed transaction ticket.
+518,33,102,18-01-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+519,410,105,25-01-2025,5,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+520,22,104,13-05-2025,5,"Love the cashback rewards on my credit card, great app."
+521,507,102,11-11-2025,2,OTP delay during KYC verification made me give up.
+522,814,103,18-05-2025,1,Hidden  charges  on  the  credit  line  were  not  clearly  explained.
+523,104,105,05-09-2025,1,Customer support did not respond to my failed transaction ticket.
+524,767,101,03-03-2025,1,KYC document upload failed three times! Very frustrating.
+525,776,104,08-09-2025,5,Customer support resolved my query quickly. Highly recommend!
+526,665,101,22-07-2025,4,"Love the cashback rewards on my credit card, great app."
+527,915,104,12-02-2025,5,Digital gold SIP is super easy to set up and track.
+528,431,103,05-09-2025,1,KYC document upload failed three times! Very frustrating.
+529,587,102,27-06-2025,2,App crashes when trying to link my bank account.
+530,139,101,06-10-2025,2,OTP  delay  during  KYC  verification  made  me  give  up.
+531,6,101,17-07-2025,1,Customer  support  did  not  respond  to  my  failed  transaction  ticket.
+532,93,103,23-03-2025,5,Super  fast  UPI  payments  and  clean  interface!
+533,978,104,01-06-2025,1,Hidden charges on the credit line were not clearly explained.
+534,729,103,18-04-2025,5,Customer support resolved my query quickly. Highly recommend!
+535,823,103,17-03-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+536,503,102,19-04-2025,2,App crashes when trying to link my bank account.
+537,758,103,24-05-2025,4,Super fast UPI payments and clean interface!
+538,810,104,01-02-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+539,465,105,30-09-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+540,126,105,02-03-2025,1,Hidden  charges  on  the  credit  line  were  not  clearly  explained.
+541,623,101,15-09-2025,4,Digital gold SIP is super easy to set up and track.
+542,967,105,24-01-2025,5,Super fast UPI payments and clean interface!
+543,753,103,20-07-2025,3,"Average experience, took some time to understand the investment tab."
+544,439,103,04-10-2025,4,Digital gold SIP is super easy to set up and track.
+545,461,105,11-01-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+546,473,103,21-11-2025,4,"Love the cashback rewards on my credit card, great app."
+547,955,105,12-02-2025,5,Super fast UPI payments and clean interface!
+548,780,105,13-11-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+549,965,104,28-09-2025,3,"Average experience, took some time to understand the investment tab."
+550,323,102,22-04-2025,5,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+551,324,102,10-04-2025,3,"App  works  okay,  though  UI  could  be  a  bit  faster."
+552,627,105,31-03-2025,1,Hidden charges on the credit line were not clearly explained.
+553,3,101,20-03-2025,3,"Good features overall, waiting for more cashback offers."
+554,269,104,27-06-2025,2,Customer support did not respond to my failed transaction ticket.
+555,298,101,06-08-2025,2,OTP delay during KYC verification made me give up.
+556,107,104,14-03-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+557,863,103,17-09-2025,2,Hidden charges on the credit line were not clearly explained.
+558,180,104,26-04-2025,4,Super fast UPI payments and clean interface!
+559,929,101,13-05-2025,4,Super fast UPI payments and clean interface!
+560,708,105,08-08-2025,5,Super  fast  UPI  payments  and  clean  interface!
+561,791,103,15-09-2025,1,App crashes when trying to link my bank account.
+562,238,101,23-07-2025,5,Digital gold SIP is super easy to set up and track.
+563,130,101,21-02-2025,2,KYC document upload failed three times! Very frustrating.
+564,529,101,01-01-2025,4,Super fast UPI payments and clean interface!
+565,872,104,01-08-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+566,132,101,20-06-2025,2,Hidden charges on the credit line were not clearly explained.
+567,848,104,28-02-2025,1,Hidden charges on the credit line were not clearly explained.
+568,959,104,01-10-2025,4,Digital gold SIP is super easy to set up and track.
+569,756,103,21-02-2025,3,"App works okay, though UI could be a bit faster."
+570,622,103,07-08-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+571,478,103,06-04-2025,3,"Good features overall, waiting for more cashback offers."
+572,948,104,03-10-2025,4,Customer support resolved my query quickly. Highly recommend!
+573,504,104,24-04-2025,4,Customer support resolved my query quickly. Highly recommend!
+574,398,104,18-01-2025,2,OTP delay during KYC verification made me give up.
+575,667,102,03-12-2025,4,Super  fast  UPI  payments  and  clean  interface!
+576,693,101,11-11-2025,3,"Average experience, took some time to understand the investment tab."
+577,696,104,27-11-2025,5,"Love the cashback rewards on my credit card, great app."
+578,787,101,14-11-2025,4,Digital gold SIP is super easy to set up and track.
+579,647,102,14-03-2025,2,App crashes when trying to link my bank account.
+580,504,102,22-06-2025,5,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+581,94,103,23-11-2025,5,Customer support resolved my query quickly. Highly recommend!
+582,353,102,28-04-2025,5,Customer support resolved my query quickly. Highly recommend!
+583,94,104,06-03-2025,5,Customer support resolved my query quickly. Highly recommend!
+584,931,101,11-08-2025,2,Customer  support  did  not  respond  to  my  failed  transaction  ticket.
+585,737,104,23-07-2025,1,OTP  delay  during  KYC  verification  made  me  give  up.
+586,953,105,01-10-2025,1,KYC document upload failed three times! Very frustrating.
+587,221,103,13-04-2025,3,"Average  experience,  took  some  time  to  understand  the  investment  tab."
+588,256,103,11-08-2025,4,Customer support resolved my query quickly. Highly recommend!
+589,631,102,26-05-2025,4,"Love the cashback rewards on my credit card, great app."
+590,267,101,27-12-2025,4,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+591,820,105,09-09-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+592,417,103,13-09-2025,3,"Average experience, took some time to understand the investment tab."
+593,144,104,28-09-2025,2,App crashes when trying to link my bank account.
+594,25,105,23-11-2025,2,App  crashes  when  trying  to  link  my  bank  account.
+595,689,102,14-10-2025,5,Super fast UPI payments and clean interface!
+596,357,103,27-09-2025,5,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+597,489,102,25-04-2025,1,OTP delay during KYC verification made me give up.
+598,99,102,10-12-2025,5,Customer support resolved my query quickly. Highly recommend!
+599,403,104,25-04-2025,3,"Good features overall, waiting for more cashback offers."
+600,638,104,10-05-2025,3,"Good features overall, waiting for more cashback offers."
+601,733,102,08-03-2025,3,"Average experience, took some time to understand the investment tab."
+602,818,103,28-02-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+603,380,101,25-08-2025,1,App crashes when trying to link my bank account.
+604,148,105,02-06-2025,3,"Average experience, took some time to understand the investment tab."
+605,729,103,04-01-2025,4,"Love the cashback rewards on my credit card, great app."
+606,451,103,16-12-2025,3,"Average experience, took some time to understand the investment tab."
+607,497,104,03-08-2025,3,"Good features overall, waiting for more cashback offers."
+608,118,102,07-10-2025,4,Super  fast  UPI  payments  and  clean  interface!
+609,447,101,11-09-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+610,622,103,04-10-2025,2,OTP delay during KYC verification made me give up.
+611,372,102,27-05-2025,5,Customer support resolved my query quickly. Highly recommend!
+612,397,101,06-12-2025,2,App crashes when trying to link my bank account.
+613,317,101,07-09-2025,4,"Love the cashback rewards on my credit card, great app."
+614,110,103,20-02-2025,1,Customer support did not respond to my failed transaction ticket.
+615,34,101,30-05-2025,4,Digital gold SIP is super easy to set up and track.
+616,582,101,19-11-2025,2,Customer support did not respond to my failed transaction ticket.
+617,668,102,10-06-2025,4,"Love the cashback rewards on my credit card, great app."
+618,917,101,12-12-2025,1,Hidden charges on the credit line were not clearly explained.
+619,139,104,08-09-2025,4,"Love the cashback rewards on my credit card, great app."
+620,514,103,10-04-2025,5,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+621,605,101,15-12-2025,4,"Love the cashback rewards on my credit card, great app."
+622,932,103,08-01-2025,5,Super fast UPI payments and clean interface!
+623,30,105,01-11-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+624,46,104,14-05-2025,5,Customer support resolved my query quickly. Highly recommend!
+625,399,103,12-10-2025,5,Super  fast  UPI  payments  and  clean  interface!
+626,579,102,26-08-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+627,426,103,12-10-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+628,952,102,02-05-2025,4,Digital gold SIP is super easy to set up and track.
+629,183,104,23-01-2025,5,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+630,594,105,14-01-2025,4,Super fast UPI payments and clean interface!
+631,787,105,19-09-2025,1,OTP  delay  during  KYC  verification  made  me  give  up.
+632,341,102,22-08-2025,4,Customer support resolved my query quickly. Highly recommend!
+633,887,105,03-09-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+634,774,102,06-01-2025,4,Super fast UPI payments and clean interface!
+635,556,101,06-08-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+636,210,105,28-08-2025,3,"Average experience, took some time to understand the investment tab."
+637,116,103,18-05-2025,1,KYC document upload failed three times! Very frustrating.
+638,575,101,17-08-2025,1,OTP delay during KYC verification made me give up.
+639,138,105,06-12-2025,2,Customer support did not respond to my failed transaction ticket.
+640,842,102,06-12-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+641,788,102,06-06-2025,4,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+642,597,105,07-09-2025,4,"Love the cashback rewards on my credit card, great app."
+643,360,105,15-02-2025,1,OTP delay during KYC verification made me give up.
+644,765,102,03-05-2025,3,"Average experience, took some time to understand the investment tab."
+645,467,102,21-09-2025,4,"Love the cashback rewards on my credit card, great app."
+646,221,105,08-11-2025,1,Hidden  charges  on  the  credit  line  were  not  clearly  explained.
+647,615,101,29-06-2025,3,"Average experience, took some time to understand the investment tab."
+648,213,101,24-12-2025,4,Customer support resolved my query quickly. Highly recommend!
+649,279,105,04-11-2025,4,Super fast UPI payments and clean interface!
+650,897,105,02-06-2025,1,Hidden charges on the credit line were not clearly explained.
+651,643,102,30-11-2025,1,Hidden charges on the credit line were not clearly explained.
+652,939,105,11-11-2025,4,Super fast UPI payments and clean interface!
+653,872,103,05-10-2025,1,KYC document upload failed three times! Very frustrating.
+654,631,101,31-08-2025,4,Customer support resolved my query quickly. Highly recommend!
+655,802,105,04-06-2025,4,Digital gold SIP is super easy to set up and track.
+656,264,101,23-01-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+657,566,105,23-07-2025,3,"Average experience, took some time to understand the investment tab."
+658,907,104,03-12-2025,2,KYC document upload failed three times! Very frustrating.
+659,571,101,02-07-2025,4,Super  fast  UPI  payments  and  clean  interface!
+660,926,104,27-05-2025,5,"Love the cashback rewards on my credit card, great app."
+661,703,102,03-12-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+662,839,103,22-11-2025,4,Super fast UPI payments and clean interface!
+663,561,103,06-08-2025,5,Super  fast  UPI  payments  and  clean  interface!
+664,348,105,26-02-2025,2,OTP delay during KYC verification made me give up.
+665,157,103,27-12-2025,2,Customer support did not respond to my failed transaction ticket.
+666,700,103,05-09-2025,4,Super  fast  UPI  payments  and  clean  interface!
+667,934,103,01-03-2025,4,Super fast UPI payments and clean interface!
+668,667,104,13-03-2025,3,"Good features overall, waiting for more cashback offers."
+669,52,105,04-07-2025,5,Digital gold SIP is super easy to set up and track.
+670,920,102,28-05-2025,4,Digital gold SIP is super easy to set up and track.
+671,396,102,28-01-2025,5,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+672,451,102,09-12-2025,4,Super fast UPI payments and clean interface!
+673,97,101,19-01-2025,5,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+674,657,104,07-06-2025,4,Super fast UPI payments and clean interface!
+675,840,103,10-03-2025,1,OTP  delay  during  KYC  verification  made  me  give  up.
+676,16,103,16-10-2025,4,"Love the cashback rewards on my credit card, great app."
+677,220,104,12-10-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+678,870,104,13-07-2025,3,"Good features overall, waiting for more cashback offers."
+679,366,103,13-03-2025,3,"Good features overall, waiting for more cashback offers."
+680,964,104,04-10-2025,3,"Average experience, took some time to understand the investment tab."
+681,781,104,17-05-2025,5,Customer support resolved my query quickly. Highly recommend!
+682,172,104,08-06-2025,5,Customer support resolved my query quickly. Highly recommend!
+683,230,101,27-01-2025,1,App crashes when trying to link my bank account.
+684,415,103,24-06-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+685,637,105,28-06-2025,2,App crashes when trying to link my bank account.
+686,1000,105,27-05-2025,3,"App works okay, though UI could be a bit faster."
+687,122,103,10-07-2025,1,Hidden  charges  on  the  credit  line  were  not  clearly  explained.
+688,201,104,21-01-2025,4,"Love the cashback rewards on my credit card, great app."
+689,874,101,25-09-2025,1,Hidden charges on the credit line were not clearly explained.
+690,203,105,27-11-2025,4,"Love the cashback rewards on my credit card, great app."
+691,357,103,16-10-2025,3,"App works okay, though UI could be a bit faster."
+692,962,101,07-12-2025,2,OTP delay during KYC verification made me give up.
+693,631,105,24-08-2025,5,Digital gold SIP is super easy to set up and track.
+694,83,105,03-01-2025,5,Digital gold SIP is super easy to set up and track.
+695,803,104,31-05-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+696,850,103,07-10-2025,4,Super fast UPI payments and clean interface!
+697,533,103,06-11-2025,2,KYC document upload failed three times! Very frustrating.
+698,229,104,21-10-2025,5,Digital gold SIP is super easy to set up and track.
+699,619,102,22-11-2025,3,"Good features overall, waiting for more cashback offers."
+700,972,105,01-10-2025,4,Customer support resolved my query quickly. Highly recommend!
+701,401,101,25-12-2025,5,Digital gold SIP is super easy to set up and track.
+702,393,103,11-06-2025,4,Super fast UPI payments and clean interface!
+703,194,101,13-11-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+704,69,104,16-10-2025,5,Super fast UPI payments and clean interface!
+705,199,101,10-03-2025,5,Super fast UPI payments and clean interface!
+706,714,104,03-06-2025,1,Customer support did not respond to my failed transaction ticket.
+707,310,103,15-11-2025,3,"Good features overall, waiting for more cashback offers."
+708,329,103,17-10-2025,5,Super fast UPI payments and clean interface!
+709,426,105,16-02-2025,2,Hidden charges on the credit line were not clearly explained.
+710,462,102,25-02-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+711,941,103,25-02-2025,2,OTP delay during KYC verification made me give up.
+712,268,103,26-10-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+713,379,105,29-01-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+714,327,104,09-02-2025,5,Digital gold SIP is super easy to set up and track.
+715,831,104,19-05-2025,5,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+716,803,103,02-11-2025,2,Hidden  charges  on  the  credit  line  were  not  clearly  explained.
+717,508,101,20-03-2025,2,Hidden charges on the credit line were not clearly explained.
+718,925,101,08-03-2025,4,Super  fast  UPI  payments  and  clean  interface!
+719,390,101,20-11-2025,5,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+720,304,103,17-04-2025,2,Hidden  charges  on  the  credit  line  were  not  clearly  explained.
+721,666,104,17-04-2025,2,App crashes when trying to link my bank account.
+722,76,104,23-11-2025,2,Customer support did not respond to my failed transaction ticket.
+723,508,101,29-03-2025,3,"App works okay, though UI could be a bit faster."
+724,740,101,18-05-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+725,875,101,01-09-2025,2,OTP delay during KYC verification made me give up.
+726,946,105,07-07-2025,1,App crashes when trying to link my bank account.
+727,174,104,27-01-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+728,252,103,28-05-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+729,263,101,13-06-2025,5,"Love the cashback rewards on my credit card, great app."
+730,919,102,24-01-2025,5,Super fast UPI payments and clean interface!
+731,232,105,09-01-2025,1,App crashes when trying to link my bank account.
+732,935,105,11-03-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+733,53,105,09-09-2025,1,App crashes when trying to link my bank account.
+734,814,102,23-04-2025,3,"Good features overall, waiting for more cashback offers."
+735,522,103,30-10-2025,4,Customer support resolved my query quickly. Highly recommend!
+736,570,103,18-04-2025,4,Digital gold SIP is super easy to set up and track.
+737,810,104,24-10-2025,4,Super fast UPI payments and clean interface!
+738,734,103,08-09-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+739,862,102,26-09-2025,1,Customer support did not respond to my failed transaction ticket.
+740,993,102,27-07-2025,4,Super fast UPI payments and clean interface!
+741,296,101,05-06-2025,3,"Good  features  overall,  waiting  for  more  cashback  offers."
+742,466,103,08-01-2025,3,"Average experience, took some time to understand the investment tab."
+743,356,103,22-09-2025,4,Customer support resolved my query quickly. Highly recommend!
+744,766,101,27-11-2025,3,"Average experience, took some time to understand the investment tab."
+745,889,105,12-09-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+746,174,103,04-04-2025,1,OTP  delay  during  KYC  verification  made  me  give  up.
+747,409,102,20-12-2025,1,KYC document upload failed three times! Very frustrating.
+748,847,104,16-10-2025,4,Super fast UPI payments and clean interface!
+749,253,104,04-05-2025,3,"App works okay, though UI could be a bit faster."
+750,817,101,04-06-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+751,1000,102,08-10-2025,3,"App works okay, though UI could be a bit faster."
+752,222,102,11-10-2025,4,Super fast UPI payments and clean interface!
+753,733,102,22-11-2025,3,"Good features overall, waiting for more cashback offers."
+754,150,103,01-11-2025,2,App  crashes  when  trying  to  link  my  bank  account.
+755,153,102,20-12-2025,2,KYC  document  upload  failed  three  times!  Very  frustrating.
+756,99,102,08-03-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+757,676,102,16-05-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+758,601,104,18-10-2025,1,OTP delay during KYC verification made me give up.
+759,778,102,06-11-2025,3,"Good  features  overall,  waiting  for  more  cashback  offers."
+760,964,104,30-07-2025,2,App crashes when trying to link my bank account.
+761,714,105,21-05-2025,4,Digital gold SIP is super easy to set up and track.
+762,293,101,03-10-2025,5,Customer support resolved my query quickly. Highly recommend!
+763,470,105,05-07-2025,2,KYC document upload failed three times! Very frustrating.
+764,4,105,07-04-2025,1,Hidden  charges  on  the  credit  line  were  not  clearly  explained.
+765,56,104,06-05-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+766,132,104,07-04-2025,5,"Love the cashback rewards on my credit card, great app."
+767,860,102,04-08-2025,1,OTP delay during KYC verification made me give up.
+768,602,102,30-05-2025,3,"Average experience, took some time to understand the investment tab."
+769,586,104,29-12-2025,4,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+770,744,102,20-12-2025,3,"Average  experience,  took  some  time  to  understand  the  investment  tab."
+771,287,104,27-03-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+772,165,105,25-04-2025,2,KYC  document  upload  failed  three  times!  Very  frustrating.
+773,962,103,01-04-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+774,29,104,16-03-2025,4,Super fast UPI payments and clean interface!
+775,883,103,22-01-2025,5,Super fast UPI payments and clean interface!
+776,307,101,29-03-2025,3,"App  works  okay,  though  UI  could  be  a  bit  faster."
+777,159,103,09-07-2025,3,"Average  experience,  took  some  time  to  understand  the  investment  tab."
+778,682,105,23-04-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+779,715,103,18-01-2025,3,"App works okay, though UI could be a bit faster."
+780,629,102,11-04-2025,4,Digital gold SIP is super easy to set up and track.
+781,361,102,25-06-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+782,535,104,18-09-2025,4,Customer support resolved my query quickly. Highly recommend!
+783,640,101,09-11-2025,1,OTP delay during KYC verification made me give up.
+784,594,103,24-06-2025,4,"Love the cashback rewards on my credit card, great app."
+785,61,105,25-12-2025,5,"Love the cashback rewards on my credit card, great app."
+786,489,102,26-04-2025,2,OTP  delay  during  KYC  verification  made  me  give  up.
+787,494,101,14-10-2025,4,Super fast UPI payments and clean interface!
+788,618,103,15-09-2025,5,Digital gold SIP is super easy to set up and track.
+789,292,104,19-11-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+790,101,103,08-10-2025,2,App crashes when trying to link my bank account.
+791,390,103,22-01-2025,4,Digital gold SIP is super easy to set up and track.
+792,681,102,23-08-2025,5,Super fast UPI payments and clean interface!
+793,341,102,13-12-2025,4,"Love the cashback rewards on my credit card, great app."
+794,106,101,08-12-2025,1,App crashes when trying to link my bank account.
+795,421,102,01-12-2025,3,"App  works  okay,  though  UI  could  be  a  bit  faster."
+796,676,104,17-08-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+797,663,105,16-05-2025,5,"Love the cashback rewards on my credit card, great app."
+798,310,104,19-01-2025,2,Hidden charges on the credit line were not clearly explained.
+799,175,103,16-06-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+800,328,103,26-04-2025,2,Hidden charges on the credit line were not clearly explained.
+801,303,102,02-06-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+802,354,102,31-12-2025,3,"App  works  okay,  though  UI  could  be  a  bit  faster."
+803,67,103,13-12-2025,5,Digital gold SIP is super easy to set up and track.
+804,667,101,13-11-2025,5,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+805,992,101,06-04-2025,2,App  crashes  when  trying  to  link  my  bank  account.
+806,881,104,22-05-2025,4,"Love the cashback rewards on my credit card, great app."
+807,475,101,11-08-2025,4,Digital gold SIP is super easy to set up and track.
+808,168,105,31-07-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+809,675,101,24-08-2025,4,Super fast UPI payments and clean interface!
+810,751,101,25-02-2025,2,App crashes when trying to link my bank account.
+811,10,103,20-07-2025,4,"Love the cashback rewards on my credit card, great app."
+812,108,101,18-09-2025,4,Customer support resolved my query quickly. Highly recommend!
+813,27,103,12-05-2025,4,Super fast UPI payments and clean interface!
+814,798,101,13-08-2025,2,OTP delay during KYC verification made me give up.
+815,750,103,19-10-2025,2,KYC document upload failed three times! Very frustrating.
+816,616,102,09-01-2025,5,Digital gold SIP is super easy to set up and track.
+817,910,103,13-02-2025,2,KYC document upload failed three times! Very frustrating.
+818,688,103,17-12-2025,5,Super  fast  UPI  payments  and  clean  interface!
+819,357,103,05-01-2025,2,App crashes when trying to link my bank account.
+820,526,104,09-10-2025,3,"Good features overall, waiting for more cashback offers."
+821,790,104,16-08-2025,5,"Love the cashback rewards on my credit card, great app."
+822,274,101,16-05-2025,4,"Love the cashback rewards on my credit card, great app."
+823,341,104,11-01-2025,4,Super fast UPI payments and clean interface!
+824,135,104,31-08-2025,1,OTP  delay  during  KYC  verification  made  me  give  up.
+825,798,102,04-10-2025,3,"App works okay, though UI could be a bit faster."
+826,126,101,10-02-2025,5,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+827,743,104,19-02-2025,3,"Good features overall, waiting for more cashback offers."
+828,270,101,19-01-2025,3,"Average experience, took some time to understand the investment tab."
+829,987,103,06-01-2025,4,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+830,326,103,21-04-2025,2,KYC document upload failed three times! Very frustrating.
+831,512,101,06-04-2025,2,Hidden  charges  on  the  credit  line  were  not  clearly  explained.
+832,752,101,07-10-2025,4,"Love the cashback rewards on my credit card, great app."
+833,742,102,03-06-2025,5,Customer support resolved my query quickly. Highly recommend!
+834,737,101,09-11-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+835,785,102,01-05-2025,4,Super fast UPI payments and clean interface!
+836,945,105,02-12-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+837,854,105,20-02-2025,5,"Love the cashback rewards on my credit card, great app."
+838,27,105,09-11-2025,4,Super  fast  UPI  payments  and  clean  interface!
+839,737,105,20-08-2025,5,Super fast UPI payments and clean interface!
+840,602,102,05-12-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+841,459,103,09-02-2025,3,"Average experience, took some time to understand the investment tab."
+842,264,105,18-03-2025,5,"Love the cashback rewards on my credit card, great app."
+843,306,103,23-01-2025,2,Hidden charges on the credit line were not clearly explained.
+844,178,104,05-05-2025,4,Digital gold SIP is super easy to set up and track.
+845,875,104,12-08-2025,5,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+846,86,101,21-06-2025,1,OTP delay during KYC verification made me give up.
+847,748,102,24-12-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+848,194,101,07-08-2025,4,Digital gold SIP is super easy to set up and track.
+849,240,104,22-08-2025,4,Super  fast  UPI  payments  and  clean  interface!
+850,4,105,20-12-2025,5,"Love the cashback rewards on my credit card, great app."
+851,516,105,25-04-2025,4,Super fast UPI payments and clean interface!
+852,882,102,08-04-2025,5,Super fast UPI payments and clean interface!
+853,466,105,02-04-2025,1,OTP delay during KYC verification made me give up.
+854,811,104,17-07-2025,1,Hidden charges on the credit line were not clearly explained.
+855,17,101,17-08-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+856,991,103,01-03-2025,4,Digital gold SIP is super easy to set up and track.
+857,895,104,30-01-2025,5,Customer support resolved my query quickly. Highly recommend!
+858,429,105,05-08-2025,5,Super fast UPI payments and clean interface!
+859,21,105,19-05-2025,1,OTP delay during KYC verification made me give up.
+860,761,105,03-04-2025,4,Digital gold SIP is super easy to set up and track.
+861,496,102,30-07-2025,1,Customer support did not respond to my failed transaction ticket.
+862,910,102,22-04-2025,5,Customer support resolved my query quickly. Highly recommend!
+863,355,101,20-07-2025,3,"Good features overall, waiting for more cashback offers."
+864,506,104,05-01-2025,5,"Love the cashback rewards on my credit card, great app."
+865,539,101,29-11-2025,1,KYC document upload failed three times! Very frustrating.
+866,55,105,22-04-2025,1,Customer  support  did  not  respond  to  my  failed  transaction  ticket.
+867,50,105,16-09-2025,5,"Love the cashback rewards on my credit card, great app."
+868,987,103,09-08-2025,5,"Love the cashback rewards on my credit card, great app."
+869,600,105,28-05-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+870,428,101,20-07-2025,1,KYC document upload failed three times! Very frustrating.
+871,611,105,09-11-2025,5,Digital gold SIP is super easy to set up and track.
+872,596,101,19-11-2025,4,"Love the cashback rewards on my credit card, great app."
+873,550,102,31-07-2025,4,"Love the cashback rewards on my credit card, great app."
+874,243,102,17-02-2025,4,"Love the cashback rewards on my credit card, great app."
+875,979,101,02-03-2025,5,Digital gold SIP is super easy to set up and track.
+876,381,101,21-12-2025,5,Super fast UPI payments and clean interface!
+877,846,104,23-06-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+878,108,103,17-08-2025,3,"Average experience, took some time to understand the investment tab."
+879,915,102,14-11-2025,3,"Average experience, took some time to understand the investment tab."
+880,844,105,21-07-2025,1,OTP delay during KYC verification made me give up.
+881,61,102,06-08-2025,4,Customer support resolved my query quickly. Highly recommend!
+882,871,103,22-07-2025,4,"Love the cashback rewards on my credit card, great app."
+883,791,103,08-02-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+884,716,104,26-05-2025,2,OTP delay during KYC verification made me give up.
+885,531,101,29-03-2025,1,Customer  support  did  not  respond  to  my  failed  transaction  ticket.
+886,847,101,17-04-2025,4,Super fast UPI payments and clean interface!
+887,119,101,08-05-2025,4,Super fast UPI payments and clean interface!
+888,868,102,12-05-2025,5,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+889,702,105,13-01-2025,4,"Love the cashback rewards on my credit card, great app."
+890,533,105,01-07-2025,1,Hidden charges on the credit line were not clearly explained.
+891,577,101,13-09-2025,5,"Love the cashback rewards on my credit card, great app."
+892,918,105,25-01-2025,3,"Average experience, took some time to understand the investment tab."
+893,688,104,08-02-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+894,173,104,20-12-2025,5,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+895,108,101,24-06-2025,3,"Average experience, took some time to understand the investment tab."
+896,970,101,28-03-2025,5,Super fast UPI payments and clean interface!
+897,185,105,29-11-2025,3,"Good features overall, waiting for more cashback offers."
+898,340,105,14-03-2025,5,Customer support resolved my query quickly. Highly recommend!
+899,393,105,17-09-2025,5,"Love the cashback rewards on my credit card, great app."
+900,640,105,22-04-2025,5,Customer support resolved my query quickly. Highly recommend!
+901,282,103,08-04-2025,5,Super fast UPI payments and clean interface!
+902,181,102,05-10-2025,3,"Good features overall, waiting for more cashback offers."
+903,804,103,05-06-2025,3,"Average experience, took some time to understand the investment tab."
+904,230,104,29-04-2025,3,"Average experience, took some time to understand the investment tab."
+905,636,101,20-09-2025,3,"Good  features  overall,  waiting  for  more  cashback  offers."
+906,756,104,05-11-2025,3,"Good features overall, waiting for more cashback offers."
+907,108,105,22-04-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+908,17,101,23-03-2025,3,"Average  experience,  took  some  time  to  understand  the  investment  tab."
+909,499,105,25-06-2025,2,OTP delay during KYC verification made me give up.
+910,742,101,12-06-2025,1,OTP  delay  during  KYC  verification  made  me  give  up.
+911,834,104,09-09-2025,4,Super fast UPI payments and clean interface!
+912,954,105,29-07-2025,1,KYC document upload failed three times! Very frustrating.
+913,914,104,12-06-2025,4,Customer support resolved my query quickly. Highly recommend!
+914,694,102,28-12-2025,3,"Average experience, took some time to understand the investment tab."
+915,432,103,10-10-2025,2,Customer  support  did  not  respond  to  my  failed  transaction  ticket.
+916,838,103,09-05-2025,5,Super fast UPI payments and clean interface!
+917,308,103,17-11-2025,3,"Average  experience,  took  some  time  to  understand  the  investment  tab."
+918,589,105,24-07-2025,2,OTP delay during KYC verification made me give up.
+919,387,104,05-11-2025,5,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+920,264,103,07-11-2025,4,Super  fast  UPI  payments  and  clean  interface!
+921,729,104,19-06-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+922,727,102,09-02-2025,3,"App  works  okay,  though  UI  could  be  a  bit  faster."
+923,18,104,04-11-2025,5,Super fast UPI payments and clean interface!
+924,816,103,28-12-2025,4,Digital gold SIP is super easy to set up and track.
+925,967,101,08-02-2025,3,"Average experience, took some time to understand the investment tab."
+926,653,102,03-05-2025,5,"Love the cashback rewards on my credit card, great app."
+927,73,102,07-11-2025,4,Customer support resolved my query quickly. Highly recommend!
+928,762,103,27-06-2025,3,"App works okay, though UI could be a bit faster."
+929,205,104,14-10-2025,4,"Love the cashback rewards on my credit card, great app."
+930,771,103,16-03-2025,5,Super fast UPI payments and clean interface!
+931,937,103,24-04-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+932,205,105,02-07-2025,5,Super fast UPI payments and clean interface!
+933,822,101,15-08-2025,4,Digital gold SIP is super easy to set up and track.
+934,341,103,01-01-2025,1,App  crashes  when  trying  to  link  my  bank  account.
+935,768,103,05-09-2025,5,Digital gold SIP is super easy to set up and track.
+936,668,102,20-07-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+937,399,101,18-05-2025,2,App crashes when trying to link my bank account.
+938,87,103,17-02-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+939,324,104,01-08-2025,5,"Love the cashback rewards on my credit card, great app."
+940,788,102,25-12-2025,3,"App works okay, though UI could be a bit faster."
+941,559,103,08-02-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+942,698,103,11-09-2025,4,Super fast UPI payments and clean interface!
+943,70,103,20-07-2025,1,Hidden charges on the credit line were not clearly explained.
+944,785,101,01-11-2025,3,"App works okay, though UI could be a bit faster."
+945,62,101,29-10-2025,2,Hidden charges on the credit line were not clearly explained.
+946,810,102,13-12-2025,3,"Average experience, took some time to understand the investment tab."
+947,437,102,17-08-2025,4,Customer support resolved my query quickly. Highly recommend!
+948,491,104,18-06-2025,3,"App  works  okay,  though  UI  could  be  a  bit  faster."
+949,962,104,04-03-2025,3,"App works okay, though UI could be a bit faster."
+950,463,103,04-12-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+951,801,102,03-08-2025,5,Digital gold SIP is super easy to set up and track.
+952,186,105,25-04-2025,5,Digital gold SIP is super easy to set up and track.
+953,398,102,21-08-2025,3,"Good features overall, waiting for more cashback offers."
+954,845,103,08-01-2025,2,App crashes when trying to link my bank account.
+955,992,105,21-10-2025,2,Hidden charges on the credit line were not clearly explained.
+956,367,103,02-05-2025,3,"Good features overall, waiting for more cashback offers."
+957,174,102,18-12-2025,1,Customer support did not respond to my failed transaction ticket.
+958,35,103,12-05-2025,5,Digital gold SIP is super easy to set up and track.
+959,367,105,29-12-2025,4,Customer support resolved my query quickly. Highly recommend!
+960,786,101,04-02-2025,5,Digital gold SIP is super easy to set up and track.
+961,708,105,26-03-2025,5,Super fast UPI payments and clean interface!
+962,246,105,04-10-2025,3,"Average  experience,  took  some  time  to  understand  the  investment  tab."
+963,892,105,19-08-2025,1,App crashes when trying to link my bank account.
+964,531,102,19-05-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+965,135,105,14-11-2025,4,Digital gold SIP is super easy to set up and track.
+966,246,105,12-06-2025,3,"App works okay, though UI could be a bit faster."
+967,63,102,12-11-2025,5,"Love the cashback rewards on my credit card, great app."
+968,549,101,04-06-2025,4,Customer support resolved my query quickly. Highly recommend!
+969,720,105,31-12-2025,5,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+970,730,104,25-07-2025,2,App crashes when trying to link my bank account.
+971,179,104,26-03-2025,3,"Good  features  overall,  waiting  for  more  cashback  offers."
+972,360,104,09-10-2025,4,Digital gold SIP is super easy to set up and track.
+973,550,101,24-06-2025,5,Super fast UPI payments and clean interface!
+974,414,102,03-02-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+975,486,101,01-05-2025,5,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+976,299,101,24-12-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+977,583,101,23-07-2025,4,Super fast UPI payments and clean interface!
+978,319,104,13-11-2025,5,Customer support resolved my query quickly. Highly recommend!
+979,659,104,03-09-2025,5,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+980,755,101,15-09-2025,2,App crashes when trying to link my bank account.
+981,998,102,06-03-2025,3,"Good features overall, waiting for more cashback offers."
+982,912,105,05-08-2025,4,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+983,863,104,17-02-2025,4,Customer support resolved my query quickly. Highly recommend!
+984,368,104,09-11-2025,2,Hidden charges on the credit line were not clearly explained.
+985,709,102,09-04-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+986,57,101,14-11-2025,2,KYC  document  upload  failed  three  times!  Very  frustrating.
+987,453,102,09-05-2025,3,"App works okay, though UI could be a bit faster."
+988,490,101,03-02-2025,3,"Good features overall, waiting for more cashback offers."
+989,191,102,03-02-2025,4,Customer support resolved my query quickly. Highly recommend!
+990,456,101,06-11-2025,5,Digital gold SIP is super easy to set up and track.
+991,446,104,30-08-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+992,892,101,18-04-2025,1,Hidden charges on the credit line were not clearly explained.
+993,305,103,05-05-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+994,304,102,28-06-2025,3,"App works okay, though UI could be a bit faster."
+995,985,103,06-05-2025,2,OTP delay during KYC verification made me give up.
+996,91,101,21-02-2025,2,App crashes when trying to link my bank account.
+997,462,103,02-11-2025,1,Customer support did not respond to my failed transaction ticket.
+998,620,103,20-10-2025,5,Digital gold SIP is super easy to set up and track.
+999,239,101,26-12-2025,5,Super fast UPI payments and clean interface!
+1000,546,102,09-07-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+1001,921,103,21-04-2025,3,"Good features overall, waiting for more cashback offers."
+1002,937,102,22-07-2025,5,Customer support resolved my query quickly. Highly recommend!
+1003,703,102,12-08-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+1004,873,103,09-12-2025,3,"Good features overall, waiting for more cashback offers."
+1005,520,101,16-01-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+1006,803,104,18-08-2025,5,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+1007,28,104,30-12-2025,5,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+1008,595,103,17-03-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+1009,92,105,31-03-2025,3,"Good features overall, waiting for more cashback offers."
+1010,658,103,26-01-2025,4,Digital gold SIP is super easy to set up and track.
+1011,174,101,22-10-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+1012,138,101,18-02-2025,2,KYC  document  upload  failed  three  times!  Very  frustrating.
+1013,155,105,11-11-2025,4,Customer support resolved my query quickly. Highly recommend!
+1014,996,105,21-01-2025,1,KYC document upload failed three times! Very frustrating.
+1015,974,103,15-11-2025,3,"Good features overall, waiting for more cashback offers."
+1016,437,101,11-08-2025,4,Super fast UPI payments and clean interface!
+1017,398,105,18-01-2025,5,Super fast UPI payments and clean interface!
+1018,991,101,04-01-2025,5,"Love the cashback rewards on my credit card, great app."
+1019,714,103,04-08-2025,4,Super fast UPI payments and clean interface!
+1020,788,102,02-03-2025,5,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+1021,247,104,01-01-2025,5,Digital gold SIP is super easy to set up and track.
+1022,191,101,25-02-2025,1,App crashes when trying to link my bank account.
+1023,341,105,20-11-2025,5,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+1024,84,104,01-11-2025,5,Super fast UPI payments and clean interface!
+1025,863,105,03-12-2025,1,KYC  document  upload  failed  three  times!  Very  frustrating.
+1026,300,101,08-09-2025,4,"Love the cashback rewards on my credit card, great app."
+1027,583,102,10-01-2025,5,"Love the cashback rewards on my credit card, great app."
+1028,310,105,21-11-2025,2,Hidden  charges  on  the  credit  line  were  not  clearly  explained.
+1029,584,101,08-02-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+1030,775,101,24-06-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+1031,427,101,16-11-2025,3,"App works okay, though UI could be a bit faster."
+1032,373,102,02-12-2025,3,"Average experience, took some time to understand the investment tab."
+1033,130,101,02-01-2025,5,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+1034,120,103,11-04-2025,3,"Average experience, took some time to understand the investment tab."
+1035,811,101,03-07-2025,2,App crashes when trying to link my bank account.
+1036,763,102,07-06-2025,4,Customer support resolved my query quickly. Highly recommend!
+1037,880,105,28-11-2025,5,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+1038,819,103,02-11-2025,4,"Love the cashback rewards on my credit card, great app."
+1039,565,103,15-06-2025,3,"App works okay, though UI could be a bit faster."
+1040,584,102,25-03-2025,5,Super fast UPI payments and clean interface!
+1041,914,104,11-12-2025,5,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+1042,934,105,15-04-2025,3,"Average  experience,  took  some  time  to  understand  the  investment  tab."
+1043,2,102,20-09-2025,4,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+1044,406,104,12-09-2025,4,Super fast UPI payments and clean interface!
+1045,695,103,21-03-2025,1,Customer support did not respond to my failed transaction ticket.
+1046,341,105,13-07-2025,4,Super fast UPI payments and clean interface!
+1047,194,105,14-05-2025,2,KYC  document  upload  failed  three  times!  Very  frustrating.
+1048,812,105,13-12-2025,4,Customer support resolved my query quickly. Highly recommend!
+1049,335,105,21-11-2025,3,"Average experience, took some time to understand the investment tab."
+1050,624,105,24-01-2025,2,KYC  document  upload  failed  three  times!  Very  frustrating.
+1051,483,102,12-02-2025,2,App crashes when trying to link my bank account.
+1052,810,105,29-07-2025,4,"Love the cashback rewards on my credit card, great app."
+1053,211,101,22-08-2025,3,"Good features overall, waiting for more cashback offers."
+1054,80,102,12-05-2025,5,Customer support resolved my query quickly. Highly recommend!
+1055,670,101,21-05-2025,1,KYC document upload failed three times! Very frustrating.
+1056,567,101,05-05-2025,5,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+1057,900,101,02-01-2025,1,App crashes when trying to link my bank account.
+1058,367,103,03-12-2025,1,OTP delay during KYC verification made me give up.
+1059,682,103,17-09-2025,5,Super fast UPI payments and clean interface!
+1060,597,103,14-12-2025,3,"Good features overall, waiting for more cashback offers."
+1061,255,105,17-07-2025,2,App crashes when trying to link my bank account.
+1062,279,103,21-02-2025,5,Customer support resolved my query quickly. Highly recommend!
+1063,63,101,30-01-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+1064,150,105,11-05-2025,1,Hidden  charges  on  the  credit  line  were  not  clearly  explained.
+1065,99,103,21-09-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+1066,721,101,03-11-2025,4,"Love the cashback rewards on my credit card, great app."
+1067,139,104,09-02-2025,2,Hidden charges on the credit line were not clearly explained.
+1068,423,105,02-06-2025,4,Super  fast  UPI  payments  and  clean  interface!
+1069,66,102,30-12-2025,2,KYC  document  upload  failed  three  times!  Very  frustrating.
+1070,466,105,15-07-2025,3,"Good features overall, waiting for more cashback offers."
+1071,400,104,06-05-2025,2,Customer support did not respond to my failed transaction ticket.
+1072,818,102,18-07-2025,4,Super fast UPI payments and clean interface!
+1073,315,103,21-07-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+1074,24,104,16-05-2025,4,Super fast UPI payments and clean interface!
+1075,205,105,12-12-2025,5,Customer support resolved my query quickly. Highly recommend!
+1076,14,103,11-11-2025,3,"Average experience, took some time to understand the investment tab."
+1077,943,103,24-03-2025,4,Super fast UPI payments and clean interface!
+1078,237,104,20-03-2025,3,"Good features overall, waiting for more cashback offers."
+1079,88,101,25-12-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+1080,977,101,26-01-2025,5,"Love the cashback rewards on my credit card, great app."
+1081,939,103,24-08-2025,5,Customer support resolved my query quickly. Highly recommend!
+1082,858,101,11-07-2025,3,"App works okay, though UI could be a bit faster."
+1083,608,103,08-07-2025,2,Hidden charges on the credit line were not clearly explained.
+1084,642,103,13-03-2025,2,Hidden  charges  on  the  credit  line  were  not  clearly  explained.
+1085,565,103,14-03-2025,3,"Average experience, took some time to understand the investment tab."
+1086,659,102,18-10-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+1087,159,105,08-02-2025,4,Digital gold SIP is super easy to set up and track.
+1088,394,103,24-02-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+1089,150,101,09-06-2025,4,Digital gold SIP is super easy to set up and track.
+1090,114,102,24-02-2025,3,"Good  features  overall,  waiting  for  more  cashback  offers."
+1091,382,102,01-02-2025,2,OTP delay during KYC verification made me give up.
+1092,67,102,09-01-2025,1,KYC  document  upload  failed  three  times!  Very  frustrating.
+1093,289,104,04-06-2025,5,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+1094,255,104,25-11-2025,4,Super fast UPI payments and clean interface!
+1095,381,103,06-12-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+1096,913,104,31-08-2025,1,OTP delay during KYC verification made me give up.
+1097,759,103,16-10-2025,4,Customer support resolved my query quickly. Highly recommend!
+1098,485,105,26-10-2025,5,Customer support resolved my query quickly. Highly recommend!
+1099,713,102,29-06-2025,4,Customer support resolved my query quickly. Highly recommend!
+1100,799,103,09-02-2025,1,App  crashes  when  trying  to  link  my  bank  account.
+1101,459,104,29-05-2025,4,Digital gold SIP is super easy to set up and track.
+1102,718,104,28-12-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+1103,519,101,21-01-2025,4,Super fast UPI payments and clean interface!
+1104,290,104,10-06-2025,1,App crashes when trying to link my bank account.
+1105,132,101,18-02-2025,1,Hidden charges on the credit line were not clearly explained.
+1106,997,101,25-05-2025,2,App crashes when trying to link my bank account.
+1107,743,102,01-05-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+1108,566,101,05-06-2025,2,KYC document upload failed three times! Very frustrating.
+1109,973,101,09-08-2025,5,Customer support resolved my query quickly. Highly recommend!
+1110,483,103,14-12-2025,3,"Good features overall, waiting for more cashback offers."
+1111,41,104,28-02-2025,1,Customer support did not respond to my failed transaction ticket.
+1112,594,103,04-02-2025,5,Super fast UPI payments and clean interface!
+1113,559,104,07-03-2025,2,KYC document upload failed three times! Very frustrating.
+1114,507,101,14-06-2025,4,Customer support resolved my query quickly. Highly recommend!
+1115,187,104,04-06-2025,2,Hidden charges on the credit line were not clearly explained.
+1116,742,103,23-06-2025,5,Customer support resolved my query quickly. Highly recommend!
+1117,293,104,25-10-2025,5,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+1118,288,104,28-11-2025,4,"Love the cashback rewards on my credit card, great app."
+1119,532,101,02-07-2025,4,Digital gold SIP is super easy to set up and track.
+1120,70,104,28-09-2025,3,"Good features overall, waiting for more cashback offers."
+1121,62,102,07-09-2025,5,Customer support resolved my query quickly. Highly recommend!
+1122,175,103,07-06-2025,5,Digital gold SIP is super easy to set up and track.
+1123,210,104,19-07-2025,4,Super fast UPI payments and clean interface!
+1124,552,104,23-08-2025,1,Customer support did not respond to my failed transaction ticket.
+1125,417,101,27-09-2025,2,Hidden charges on the credit line were not clearly explained.
+1126,661,102,01-06-2025,5,Digital gold SIP is super easy to set up and track.
+1127,428,104,23-09-2025,5,"Love the cashback rewards on my credit card, great app."
+1128,474,102,21-12-2025,5,Super fast UPI payments and clean interface!
+1129,850,105,23-02-2025,3,"Good features overall, waiting for more cashback offers."
+1130,292,101,20-04-2025,5,"Love the cashback rewards on my credit card, great app."
+1131,896,103,25-06-2025,4,Customer support resolved my query quickly. Highly recommend!
+1132,827,101,24-08-2025,4,Super fast UPI payments and clean interface!
+1133,453,101,08-06-2025,4,"Love the cashback rewards on my credit card, great app."
+1134,216,101,11-01-2025,1,OTP  delay  during  KYC  verification  made  me  give  up.
+1135,951,103,23-02-2025,2,OTP delay during KYC verification made me give up.
+1136,602,102,25-02-2025,4,Customer support resolved my query quickly. Highly recommend!
+1137,366,104,18-08-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+1138,375,103,27-11-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+1139,859,101,13-09-2025,4,Customer support resolved my query quickly. Highly recommend!
+1140,329,102,29-11-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+1141,767,103,21-04-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+1142,139,102,13-01-2025,2,KYC document upload failed three times! Very frustrating.
+1143,4,104,30-05-2025,5,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+1144,166,104,24-06-2025,2,KYC document upload failed three times! Very frustrating.
+1145,898,101,23-05-2025,4,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+1146,422,104,29-04-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+1147,588,102,24-03-2025,5,Customer support resolved my query quickly. Highly recommend!
+1148,738,105,10-04-2025,5,Super fast UPI payments and clean interface!
+1149,2,104,27-06-2025,1,Customer support did not respond to my failed transaction ticket.
+1150,644,101,11-12-2025,5,"Love the cashback rewards on my credit card, great app."
+1151,533,103,20-05-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+1152,257,105,16-05-2025,1,KYC document upload failed three times! Very frustrating.
+1153,814,102,17-01-2025,4,Digital gold SIP is super easy to set up and track.
+1154,765,101,02-06-2025,1,Hidden  charges  on  the  credit  line  were  not  clearly  explained.
+1155,969,102,19-02-2025,5,Super fast UPI payments and clean interface!
+1156,851,104,11-06-2025,2,Hidden charges on the credit line were not clearly explained.
+1157,812,102,23-10-2025,4,"Love the cashback rewards on my credit card, great app."
+1158,363,102,11-02-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+1159,183,102,17-01-2025,4,Super fast UPI payments and clean interface!
+1160,223,101,17-12-2025,1,Hidden charges on the credit line were not clearly explained.
+1161,170,102,15-10-2025,4,Customer support resolved my query quickly. Highly recommend!
+1162,612,103,17-09-2025,4,Digital gold SIP is super easy to set up and track.
+1163,301,102,04-10-2025,5,Super  fast  UPI  payments  and  clean  interface!
+1164,793,104,20-12-2025,4,Customer support resolved my query quickly. Highly recommend!
+1165,219,105,22-09-2025,1,KYC  document  upload  failed  three  times!  Very  frustrating.
+1166,212,101,01-12-2025,3,"Average experience, took some time to understand the investment tab."
+1167,155,102,29-09-2025,2,OTP  delay  during  KYC  verification  made  me  give  up.
+1168,477,104,21-06-2025,1,App crashes when trying to link my bank account.
+1169,822,101,23-07-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
+1170,564,105,24-07-2025,4,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+1171,865,101,28-03-2025,4,Digital gold SIP is super easy to set up and track.
+1172,376,103,20-11-2025,3,"Good features overall, waiting for more cashback offers."
+1173,202,105,20-10-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+1174,906,103,10-12-2025,3,"Average experience, took some time to understand the investment tab."
+1175,850,101,09-06-2025,4,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+1176,153,105,07-08-2025,4,"Love the cashback rewards on my credit card, great app."
+1177,85,105,23-01-2025,5,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+1178,477,101,27-03-2025,4,Digital gold SIP is super easy to set up and track.
+1179,900,101,19-06-2025,1,App crashes when trying to link my bank account.
+1180,847,102,02-05-2025,5,Zero-balance account opened in 5 minutes. Very smooth experience.
+1181,281,104,08-12-2025,3,"Good features overall, waiting for more cashback offers."
+1182,828,104,05-01-2025,3,"Good features overall, waiting for more cashback offers."
+1183,88,105,31-10-2025,1,Hidden charges on the credit line were not clearly explained.
+1184,403,102,01-04-2025,5,Digital gold SIP is super easy to set up and track.
+1185,73,101,09-02-2025,5,Customer support resolved my query quickly. Highly recommend!
+1186,185,103,05-11-2025,5,Digital  gold  SIP  is  super  easy  to  set  up  and  track.
+1187,991,105,09-02-2025,4,"Love the cashback rewards on my credit card, great app."
+1188,782,102,08-03-2025,5,Customer  support  resolved  my  query  quickly.  Highly  recommend!
+1189,357,102,07-10-2025,3,"Average experience, took some time to understand the investment tab."
+1190,810,104,19-07-2025,1,Hidden charges on the credit line were not clearly explained.
+1191,497,102,23-03-2025,4,"Love the cashback rewards on my credit card, great app."
+1192,920,105,01-05-2025,4,Super fast UPI payments and clean interface!
+1193,574,102,01-05-2025,5,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+1194,206,102,30-08-2025,4,Digital gold SIP is super easy to set up and track.
+1195,116,103,21-11-2025,4,Digital gold SIP is super easy to set up and track.
+1196,416,104,26-11-2025,4,Customer support resolved my query quickly. Highly recommend!
+1197,493,105,09-07-2025,4,Zero-balance  account  opened  in  5  minutes.  Very  smooth  experience.
+1198,51,102,15-03-2025,4,"Love  the  cashback  rewards  on  my  credit  card,  great  app."
+1199,207,104,04-12-2025,5,"Love the cashback rewards on my credit card, great app."
+1200,6,105,21-03-2025,4,Zero-balance account opened in 5 minutes. Very smooth experience.
