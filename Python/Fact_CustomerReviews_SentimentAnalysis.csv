@@ -1,0 +1,1201 @@
+ReviewID,CustomerID,ProductID,ReviewDate,Rating,ReviewText,SentimentScore,SentimentCategory,SentimentBucket
+1,172,101,2025-09-02,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+2,277,104,2025-11-01,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+3,856,101,2025-09-12,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+4,740,101,2025-06-30,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+5,446,102,2025-01-17,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+6,452,105,2025-05-21,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+7,14,101,2025-06-20,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+8,396,102,2025-03-01,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+9,325,104,2025-06-25,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+10,680,103,2025-03-18,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+11,412,104,2025-03-31,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+12,475,102,2025-03-11,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+13,278,101,2025-08-10,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+14,793,103,2025-02-23,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+15,947,102,2025-10-13,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+16,243,105,2025-03-11,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+17,621,105,2025-07-19,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+18,259,104,2025-11-29,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+19,423,104,2025-02-14,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+20,510,103,2025-11-25,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+21,206,104,2025-11-30,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+22,594,102,2025-07-30,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+23,5,104,2025-01-17,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+24,439,104,2025-05-27,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+25,445,101,2025-05-26,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+26,878,101,2025-01-04,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+27,365,105,2025-06-15,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+28,255,101,2025-01-28,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+29,875,104,2025-03-08,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+30,883,102,2025-01-03,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+31,732,102,2025-06-24,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+32,957,104,2025-12-18,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+33,793,102,2025-03-22,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+34,793,104,2025-10-19,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+35,61,105,2025-12-14,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+36,834,104,2025-02-17,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+37,151,103,2025-01-18,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+38,152,104,2025-08-04,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+39,853,105,2025-11-27,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+40,144,104,2025-12-11,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+41,328,102,2025-05-26,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+42,270,101,2025-02-11,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+43,383,105,2025-06-30,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+44,511,103,2025-07-03,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+45,325,105,2025-04-06,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+46,903,103,2025-03-25,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+47,861,102,2025-04-27,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+48,965,103,2025-04-29,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+49,138,105,2025-09-11,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+50,794,103,2025-04-27,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+51,317,103,2025-12-14,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+52,938,104,2025-12-21,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+53,56,103,2025-08-30,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+54,652,104,2025-05-21,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+55,889,105,2025-04-19,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+56,815,101,2025-07-29,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+57,611,105,2025-08-15,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+58,629,105,2025-03-26,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+59,652,103,2025-03-09,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+60,365,105,2025-06-28,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+61,52,102,2025-05-26,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+62,659,103,2025-08-29,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+63,786,105,2025-05-14,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+64,359,101,2025-11-30,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+65,942,103,2025-05-21,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+66,527,101,2025-08-01,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+67,752,102,2025-10-30,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+68,331,104,2025-10-04,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+69,635,101,2025-08-30,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+70,168,101,2025-11-23,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+71,316,102,2025-02-18,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+72,263,103,2025-09-11,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+73,786,104,2025-11-22,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+74,379,101,2025-08-16,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+75,739,101,2025-11-23,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+76,223,102,2025-08-16,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+77,895,102,2025-03-08,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+78,981,104,2025-11-07,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+79,42,104,2025-09-20,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+80,947,105,2025-09-13,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+81,994,102,2025-11-14,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+82,200,104,2025-10-17,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+83,284,103,2025-02-25,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+84,230,105,2025-07-05,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+85,170,104,2025-03-17,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+86,823,103,2025-02-23,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+87,170,104,2025-05-26,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+88,506,101,2025-07-04,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+89,210,101,2025-11-28,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+90,682,102,2025-11-25,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+91,393,101,2025-11-12,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+92,389,103,2025-11-19,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+93,822,101,2025-01-23,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+94,679,105,2025-10-16,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+95,774,104,2025-01-29,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+96,129,103,2025-04-27,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+97,805,104,2025-04-09,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+98,221,104,2025-07-16,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+99,570,104,2025-11-21,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+100,948,104,2025-05-27,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+101,184,104,2025-09-21,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+102,91,101,2025-06-28,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+103,212,105,2025-09-09,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+104,457,105,2025-04-09,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+105,307,103,2025-12-01,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+106,579,104,2025-12-04,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+107,996,104,2025-04-01,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+108,7,105,2025-03-14,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+109,77,103,2025-08-19,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+110,424,105,2025-06-19,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+111,691,101,2025-10-05,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+112,122,101,2025-04-09,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+113,134,101,2025-09-02,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+114,849,103,2025-08-01,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+115,826,104,2025-08-24,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+116,738,103,2025-01-28,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+117,2,101,2025-01-01,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+118,351,104,2025-07-13,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+119,865,104,2025-07-05,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+120,603,104,2025-09-03,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+121,346,101,2025-08-10,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+122,771,102,2025-05-04,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+123,913,104,2025-12-26,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+124,652,101,2025-08-03,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+125,343,102,2025-08-25,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+126,795,103,2025-03-26,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+127,727,105,2025-02-05,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+128,208,101,2025-10-22,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+129,889,101,2025-09-03,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+130,125,104,2025-11-06,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+131,471,101,2025-06-19,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+132,472,105,2025-11-24,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+133,442,102,2025-02-23,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+134,34,105,2025-11-15,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+135,278,105,2025-08-04,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+136,884,105,2025-04-23,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+137,319,104,2025-08-20,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+138,517,102,2025-05-12,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+139,413,105,2025-07-20,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+140,458,103,2025-09-15,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+141,799,101,2025-10-19,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+142,264,104,2025-06-20,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+143,832,102,2025-04-21,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+144,90,101,2025-06-17,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+145,68,103,2025-01-10,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+146,301,104,2025-06-07,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+147,461,101,2025-08-04,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+148,687,102,2025-12-06,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+149,383,105,2025-07-29,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+150,88,102,2025-03-02,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+151,109,105,2025-02-08,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+152,823,101,2025-01-14,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+153,312,104,2025-06-06,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+154,356,105,2025-02-03,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+155,632,103,2025-03-21,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+156,887,101,2025-11-15,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+157,863,105,2025-11-02,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+158,437,101,2025-11-24,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+159,985,103,2025-06-07,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+160,437,104,2025-02-19,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+161,856,105,2025-05-23,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+162,887,104,2025-01-26,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+163,532,103,2025-10-11,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+164,664,104,2025-09-06,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+165,331,104,2025-04-01,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+166,61,102,2025-02-12,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+167,886,104,2025-02-17,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+168,446,102,2025-03-19,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+169,953,104,2025-08-03,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+170,604,103,2025-09-17,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+171,78,105,2025-10-21,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+172,882,104,2025-04-29,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+173,149,104,2025-09-06,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+174,336,105,2025-06-06,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+175,177,102,2025-11-12,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+176,271,102,2025-12-22,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+177,94,102,2025-09-25,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+178,664,103,2025-09-02,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+179,689,103,2025-02-22,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+180,372,103,2025-05-08,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+181,15,105,2025-04-21,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+182,328,102,2025-06-13,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+183,241,103,2025-12-24,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+184,817,104,2025-10-22,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+185,170,105,2025-01-04,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+186,13,104,2025-12-30,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+187,334,105,2025-01-23,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+188,175,105,2025-05-30,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+189,389,102,2025-07-07,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+190,185,105,2025-04-07,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+191,439,102,2025-11-19,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+192,742,102,2025-07-14,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+193,552,102,2025-12-13,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+194,960,101,2025-07-29,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+195,66,101,2025-07-09,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+196,461,101,2025-04-21,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+197,896,103,2025-08-16,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+198,872,105,2025-09-18,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+199,500,101,2025-05-02,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+200,484,101,2025-09-26,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+201,189,105,2025-10-26,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+202,722,102,2025-12-02,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+203,890,105,2025-07-19,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+204,766,103,2025-04-10,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+205,399,103,2025-05-28,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+206,950,104,2025-03-21,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+207,988,102,2025-05-24,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+208,820,102,2025-10-29,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+209,531,101,2025-08-18,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+210,747,104,2025-10-19,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+211,270,103,2025-02-08,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+212,542,102,2025-09-23,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+213,391,102,2025-10-26,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+214,711,102,2025-09-06,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+215,109,101,2025-05-06,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+216,369,104,2025-11-03,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+217,935,102,2025-06-11,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+218,308,101,2025-03-13,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+219,560,105,2025-10-26,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+220,966,105,2025-09-21,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+221,781,101,2025-09-26,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+222,290,105,2025-03-31,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+223,27,102,2025-07-31,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+224,572,105,2025-05-27,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+225,853,104,2025-03-10,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+226,880,104,2025-09-11,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+227,801,102,2025-02-07,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+228,517,101,2025-06-05,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+229,48,105,2025-08-29,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+230,790,104,2025-09-20,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+231,569,101,2025-10-12,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+232,539,104,2025-05-23,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+233,977,102,2025-02-23,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+234,709,104,2025-06-08,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+235,703,102,2025-02-24,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+236,459,101,2025-06-07,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+237,506,103,2025-09-27,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+238,546,103,2025-11-09,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+239,25,103,2025-03-01,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+240,172,104,2025-02-15,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+241,589,103,2025-04-26,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+242,921,101,2025-08-24,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+243,66,102,2025-07-23,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+244,557,101,2025-02-08,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+245,181,101,2025-10-17,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+246,94,105,2025-06-09,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+247,397,101,2025-12-27,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+248,477,104,2025-03-15,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+249,761,103,2025-07-06,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+250,8,104,2025-04-15,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+251,984,102,2025-07-05,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+252,432,102,2025-06-16,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+253,854,105,2025-05-20,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+254,37,103,2025-12-07,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+255,227,102,2025-01-16,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+256,886,105,2025-03-18,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+257,96,102,2025-06-23,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+258,245,102,2025-10-16,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+259,530,103,2025-09-04,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+260,603,103,2025-09-16,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+261,566,103,2025-02-22,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+262,370,101,2025-02-17,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+263,664,101,2025-05-18,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+264,801,101,2025-04-26,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+265,370,105,2025-12-12,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+266,761,103,2025-11-26,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+267,782,105,2025-01-11,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+268,385,103,2025-02-23,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+269,8,104,2025-01-09,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+270,785,103,2025-01-17,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+271,761,105,2025-03-24,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+272,363,101,2025-05-24,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+273,678,102,2025-12-11,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+274,291,102,2025-11-06,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+275,901,105,2025-11-24,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+276,910,101,2025-05-12,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+277,83,101,2025-04-27,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+278,292,104,2025-07-12,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+279,805,102,2025-12-30,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+280,929,105,2025-08-13,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+281,885,103,2025-07-06,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+282,574,101,2025-01-26,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+283,437,105,2025-06-29,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+284,435,103,2025-03-11,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+285,209,104,2025-11-19,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+286,534,102,2025-05-14,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+287,271,104,2025-12-07,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+288,203,104,2025-01-04,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+289,804,104,2025-01-07,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+290,331,102,2025-12-05,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+291,96,104,2025-08-04,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+292,930,105,2025-06-27,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+293,273,101,2025-02-19,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+294,360,105,2025-05-18,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+295,193,105,2025-04-15,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+296,634,101,2025-01-14,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+297,600,104,2025-11-30,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+298,112,102,2025-02-01,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+299,285,104,2025-09-03,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+300,365,104,2025-03-28,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+301,944,103,2025-01-30,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+302,907,103,2025-05-07,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+303,159,103,2025-08-28,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+304,175,105,2025-08-10,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+305,644,103,2025-02-24,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+306,157,103,2025-12-16,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+307,962,105,2025-07-29,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+308,781,101,2025-10-16,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+309,358,102,2025-09-29,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+310,903,101,2025-06-23,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+311,911,101,2025-12-10,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+312,923,105,2025-05-29,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+313,476,104,2025-10-31,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+314,663,101,2025-01-09,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+315,593,104,2025-01-18,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+316,934,103,2025-06-28,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+317,447,105,2025-03-01,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+318,818,104,2025-08-30,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+319,791,103,2025-07-10,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+320,614,104,2025-11-16,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+321,419,102,2025-03-26,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+322,271,102,2025-09-08,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+323,650,105,2025-02-10,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+324,416,103,2025-12-16,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+325,272,101,2025-12-17,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+326,460,104,2025-09-23,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+327,592,105,2025-08-16,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+328,657,104,2025-01-18,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+329,483,101,2025-03-23,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+330,439,102,2025-08-15,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+331,256,105,2025-01-24,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+332,270,102,2025-05-28,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+333,494,101,2025-08-12,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+334,67,101,2025-05-27,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+335,210,103,2025-08-25,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+336,320,101,2025-05-24,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+337,813,104,2025-06-06,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+338,101,104,2025-09-20,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+339,413,102,2025-08-31,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+340,890,105,2025-11-06,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+341,128,103,2025-10-08,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+342,912,101,2025-07-27,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+343,543,101,2025-12-14,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+344,521,105,2025-01-20,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+345,971,104,2025-04-05,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+346,479,102,2025-05-15,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+347,832,105,2025-08-23,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+348,81,103,2025-10-16,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+349,195,104,2025-03-10,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+350,533,101,2025-06-06,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+351,795,105,2025-04-28,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+352,412,103,2025-09-08,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+353,489,102,2025-10-15,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+354,99,102,2025-04-30,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+355,910,102,2025-11-22,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+356,77,103,2025-06-26,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+357,705,105,2025-10-01,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+358,408,104,2025-02-02,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+359,319,101,2025-08-31,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+360,159,105,2025-09-10,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+361,424,103,2025-09-29,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+362,32,102,2025-10-28,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+363,178,105,2025-09-19,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+364,227,105,2025-11-28,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+365,775,101,2025-10-12,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+366,662,105,2025-02-19,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+367,608,103,2025-05-06,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+368,747,102,2025-05-05,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+369,172,103,2025-09-19,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+370,819,102,2025-04-29,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+371,31,101,2025-12-14,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+372,87,103,2025-12-27,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+373,1,103,2025-05-31,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+374,576,102,2025-08-03,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+375,516,103,2025-07-26,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+376,999,105,2025-08-06,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+377,823,102,2025-08-20,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+378,426,102,2025-11-09,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+379,723,102,2025-07-28,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+380,369,104,2025-05-30,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+381,258,102,2025-08-01,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+382,488,103,2025-08-02,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+383,227,103,2025-09-04,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+384,371,105,2025-03-12,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+385,518,102,2025-07-31,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+386,197,104,2025-05-30,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+387,195,105,2025-07-13,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+388,333,101,2025-04-04,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+389,64,102,2025-03-03,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+390,341,105,2025-10-12,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+391,778,101,2025-01-02,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+392,214,102,2025-10-29,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+393,521,101,2025-06-05,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+394,161,104,2025-11-09,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+395,525,104,2025-06-13,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+396,424,101,2025-11-11,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+397,4,104,2025-09-15,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+398,241,102,2025-11-15,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+399,814,103,2025-10-29,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+400,68,104,2025-07-11,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+401,309,105,2025-07-13,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+402,996,101,2025-12-17,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+403,773,101,2025-06-24,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+404,491,102,2025-09-25,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+405,586,104,2025-01-04,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+406,848,101,2025-07-28,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+407,199,101,2025-08-14,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+408,169,103,2025-05-30,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+409,720,105,2025-02-16,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+410,778,104,2025-11-14,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+411,868,103,2025-05-15,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+412,196,103,2025-04-03,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+413,892,105,2025-10-07,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+414,603,104,2025-10-29,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+415,801,101,2025-09-21,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+416,38,103,2025-02-25,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+417,229,103,2025-09-27,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+418,822,104,2025-03-03,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+419,628,101,2025-03-26,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+420,23,105,2025-11-28,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+421,963,101,2025-12-18,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+422,871,103,2025-06-19,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+423,32,101,2025-09-01,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+424,873,105,2025-09-06,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+425,657,102,2025-08-03,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+426,453,101,2025-11-28,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+427,54,103,2025-02-20,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+428,978,104,2025-09-07,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+429,660,102,2025-03-07,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+430,616,104,2025-09-03,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+431,483,103,2025-06-18,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+432,829,102,2025-01-16,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+433,687,101,2025-03-25,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+434,285,103,2025-04-15,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+435,861,105,2025-08-17,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+436,242,104,2025-07-18,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+437,862,105,2025-11-06,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+438,9,105,2025-09-03,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+439,81,103,2025-03-04,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+440,40,105,2025-05-27,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+441,267,104,2025-05-23,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+442,371,103,2025-05-20,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+443,422,101,2025-02-01,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+444,665,102,2025-10-09,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+445,93,105,2025-05-06,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+446,8,102,2025-08-18,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+447,32,102,2025-06-10,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+448,118,101,2025-10-14,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+449,492,104,2025-01-01,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+450,109,102,2025-10-22,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+451,822,105,2025-11-18,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+452,972,104,2025-11-10,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+453,312,104,2025-05-06,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+454,69,105,2025-07-26,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+455,753,105,2025-07-30,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+456,784,105,2025-07-20,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+457,11,102,2025-03-14,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+458,702,105,2025-09-22,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+459,413,104,2025-07-07,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+460,464,101,2025-06-10,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+461,979,102,2025-05-12,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+462,136,101,2025-12-01,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+463,554,101,2025-02-09,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+464,919,103,2025-09-17,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+465,809,105,2025-03-25,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+466,395,103,2025-01-14,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+467,437,105,2025-08-03,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+468,616,102,2025-04-22,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+469,308,101,2025-05-20,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+470,653,104,2025-06-17,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+471,149,104,2025-08-05,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+472,179,104,2025-08-18,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+473,203,102,2025-04-26,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+474,862,105,2025-06-09,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+475,275,103,2025-06-14,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+476,890,102,2025-10-22,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+477,425,103,2025-02-03,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+478,65,104,2025-05-06,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+479,144,102,2025-05-11,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+480,915,103,2025-05-25,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+481,675,101,2025-04-23,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+482,422,104,2025-12-12,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+483,54,101,2025-11-05,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+484,723,105,2025-11-05,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+485,848,103,2025-04-19,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+486,185,103,2025-11-19,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+487,546,104,2025-11-28,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+488,777,102,2025-09-17,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+489,342,101,2025-05-06,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+490,475,103,2025-11-13,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+491,716,105,2025-03-12,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+492,688,103,2025-05-18,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+493,61,104,2025-11-12,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+494,640,103,2025-10-31,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+495,245,101,2025-04-29,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+496,317,102,2025-11-02,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+497,777,102,2025-10-08,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+498,18,101,2025-10-27,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+499,364,101,2025-08-30,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+500,873,103,2025-12-17,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+501,246,103,2025-11-21,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+502,764,105,2025-03-23,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+503,339,103,2025-12-30,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+504,743,104,2025-03-17,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+505,381,104,2025-06-26,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+506,225,102,2025-11-01,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+507,213,101,2025-01-16,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+508,553,105,2025-09-18,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+509,544,102,2025-09-29,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+510,580,103,2025-09-04,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+511,457,105,2025-04-12,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+512,576,104,2025-07-05,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+513,697,105,2025-05-30,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+514,772,103,2025-06-24,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+515,696,104,2025-11-24,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+516,459,101,2025-10-01,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+517,533,104,2025-06-18,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+518,33,102,2025-01-18,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+519,410,105,2025-01-25,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+520,22,104,2025-05-13,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+521,507,102,2025-11-11,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+522,814,103,2025-05-18,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+523,104,105,2025-09-05,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+524,767,101,2025-03-03,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+525,776,104,2025-09-08,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+526,665,101,2025-07-22,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+527,915,104,2025-02-12,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+528,431,103,2025-09-05,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+529,587,102,2025-06-27,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+530,139,101,2025-10-06,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+531,6,101,2025-07-17,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+532,93,103,2025-03-23,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+533,978,104,2025-06-01,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+534,729,103,2025-04-18,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+535,823,103,2025-03-17,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+536,503,102,2025-04-19,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+537,758,103,2025-05-24,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+538,810,104,2025-02-01,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+539,465,105,2025-09-30,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+540,126,105,2025-03-02,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+541,623,101,2025-09-15,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+542,967,105,2025-01-24,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+543,753,103,2025-07-20,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+544,439,103,2025-10-04,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+545,461,105,2025-01-11,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+546,473,103,2025-11-21,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+547,955,105,2025-02-12,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+548,780,105,2025-11-13,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+549,965,104,2025-09-28,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+550,323,102,2025-04-22,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+551,324,102,2025-04-10,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+552,627,105,2025-03-31,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+553,3,101,2025-03-20,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+554,269,104,2025-06-27,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+555,298,101,2025-08-06,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+556,107,104,2025-03-14,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+557,863,103,2025-09-17,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+558,180,104,2025-04-26,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+559,929,101,2025-05-13,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+560,708,105,2025-08-08,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+561,791,103,2025-09-15,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+562,238,101,2025-07-23,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+563,130,101,2025-02-21,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+564,529,101,2025-01-01,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+565,872,104,2025-08-01,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+566,132,101,2025-06-20,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+567,848,104,2025-02-28,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+568,959,104,2025-10-01,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+569,756,103,2025-02-21,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+570,622,103,2025-08-07,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+571,478,103,2025-04-06,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+572,948,104,2025-10-03,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+573,504,104,2025-04-24,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+574,398,104,2025-01-18,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+575,667,102,2025-12-03,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+576,693,101,2025-11-11,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+577,696,104,2025-11-27,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+578,787,101,2025-11-14,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+579,647,102,2025-03-14,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+580,504,102,2025-06-22,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+581,94,103,2025-11-23,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+582,353,102,2025-04-28,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+583,94,104,2025-03-06,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+584,931,101,2025-08-11,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+585,737,104,2025-07-23,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+586,953,105,2025-10-01,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+587,221,103,2025-04-13,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+588,256,103,2025-08-11,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+589,631,102,2025-05-26,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+590,267,101,2025-12-27,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+591,820,105,2025-09-09,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+592,417,103,2025-09-13,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+593,144,104,2025-09-28,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+594,25,105,2025-11-23,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+595,689,102,2025-10-14,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+596,357,103,2025-09-27,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+597,489,102,2025-04-25,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+598,99,102,2025-12-10,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+599,403,104,2025-04-25,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+600,638,104,2025-05-10,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+601,733,102,2025-03-08,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+602,818,103,2025-02-28,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+603,380,101,2025-08-25,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+604,148,105,2025-06-02,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+605,729,103,2025-01-04,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+606,451,103,2025-12-16,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+607,497,104,2025-08-03,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+608,118,102,2025-10-07,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+609,447,101,2025-09-11,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+610,622,103,2025-10-04,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+611,372,102,2025-05-27,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+612,397,101,2025-12-06,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+613,317,101,2025-09-07,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+614,110,103,2025-02-20,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+615,34,101,2025-05-30,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+616,582,101,2025-11-19,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+617,668,102,2025-06-10,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+618,917,101,2025-12-12,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+619,139,104,2025-09-08,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+620,514,103,2025-04-10,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+621,605,101,2025-12-15,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+622,932,103,2025-01-08,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+623,30,105,2025-11-01,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+624,46,104,2025-05-14,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+625,399,103,2025-10-12,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+626,579,102,2025-08-26,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+627,426,103,2025-10-12,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+628,952,102,2025-05-02,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+629,183,104,2025-01-23,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+630,594,105,2025-01-14,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+631,787,105,2025-09-19,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+632,341,102,2025-08-22,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+633,887,105,2025-09-03,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+634,774,102,2025-01-06,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+635,556,101,2025-08-06,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+636,210,105,2025-08-28,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+637,116,103,2025-05-18,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+638,575,101,2025-08-17,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+639,138,105,2025-12-06,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+640,842,102,2025-12-06,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+641,788,102,2025-06-06,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+642,597,105,2025-09-07,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+643,360,105,2025-02-15,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+644,765,102,2025-05-03,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+645,467,102,2025-09-21,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+646,221,105,2025-11-08,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+647,615,101,2025-06-29,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+648,213,101,2025-12-24,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+649,279,105,2025-11-04,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+650,897,105,2025-06-02,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+651,643,102,2025-11-30,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+652,939,105,2025-11-11,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+653,872,103,2025-10-05,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+654,631,101,2025-08-31,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+655,802,105,2025-06-04,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+656,264,101,2025-01-23,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+657,566,105,2025-07-23,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+658,907,104,2025-12-03,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+659,571,101,2025-07-02,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+660,926,104,2025-05-27,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+661,703,102,2025-12-03,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+662,839,103,2025-11-22,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+663,561,103,2025-08-06,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+664,348,105,2025-02-26,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+665,157,103,2025-12-27,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+666,700,103,2025-09-05,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+667,934,103,2025-03-01,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+668,667,104,2025-03-13,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+669,52,105,2025-07-04,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+670,920,102,2025-05-28,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+671,396,102,2025-01-28,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+672,451,102,2025-12-09,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+673,97,101,2025-01-19,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+674,657,104,2025-06-07,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+675,840,103,2025-03-10,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+676,16,103,2025-10-16,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+677,220,104,2025-10-12,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+678,870,104,2025-07-13,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+679,366,103,2025-03-13,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+680,964,104,2025-10-04,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+681,781,104,2025-05-17,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+682,172,104,2025-06-08,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+683,230,101,2025-01-27,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+684,415,103,2025-06-24,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+685,637,105,2025-06-28,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+686,1000,105,2025-05-27,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+687,122,103,2025-07-10,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+688,201,104,2025-01-21,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+689,874,101,2025-09-25,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+690,203,105,2025-11-27,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+691,357,103,2025-10-16,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+692,962,101,2025-12-07,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+693,631,105,2025-08-24,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+694,83,105,2025-01-03,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+695,803,104,2025-05-31,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+696,850,103,2025-10-07,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+697,533,103,2025-11-06,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+698,229,104,2025-10-21,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+699,619,102,2025-11-22,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+700,972,105,2025-10-01,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+701,401,101,2025-12-25,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+702,393,103,2025-06-11,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+703,194,101,2025-11-13,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+704,69,104,2025-10-16,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+705,199,101,2025-03-10,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+706,714,104,2025-06-03,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+707,310,103,2025-11-15,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+708,329,103,2025-10-17,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+709,426,105,2025-02-16,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+710,462,102,2025-02-25,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+711,941,103,2025-02-25,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+712,268,103,2025-10-26,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+713,379,105,2025-01-29,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+714,327,104,2025-02-09,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+715,831,104,2025-05-19,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+716,803,103,2025-11-02,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+717,508,101,2025-03-20,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+718,925,101,2025-03-08,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+719,390,101,2025-11-20,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+720,304,103,2025-04-17,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+721,666,104,2025-04-17,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+722,76,104,2025-11-23,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+723,508,101,2025-03-29,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+724,740,101,2025-05-18,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+725,875,101,2025-09-01,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+726,946,105,2025-07-07,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+727,174,104,2025-01-27,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+728,252,103,2025-05-28,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+729,263,101,2025-06-13,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+730,919,102,2025-01-24,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+731,232,105,2025-01-09,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+732,935,105,2025-03-11,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+733,53,105,2025-09-09,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+734,814,102,2025-04-23,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+735,522,103,2025-10-30,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+736,570,103,2025-04-18,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+737,810,104,2025-10-24,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+738,734,103,2025-09-08,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+739,862,102,2025-09-26,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+740,993,102,2025-07-27,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+741,296,101,2025-06-05,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+742,466,103,2025-01-08,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+743,356,103,2025-09-22,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+744,766,101,2025-11-27,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+745,889,105,2025-09-12,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+746,174,103,2025-04-04,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+747,409,102,2025-12-20,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+748,847,104,2025-10-16,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+749,253,104,2025-05-04,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+750,817,101,2025-06-04,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+751,1000,102,2025-10-08,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+752,222,102,2025-10-11,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+753,733,102,2025-11-22,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+754,150,103,2025-11-01,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+755,153,102,2025-12-20,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+756,99,102,2025-03-08,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+757,676,102,2025-05-16,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+758,601,104,2025-10-18,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+759,778,102,2025-11-06,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+760,964,104,2025-07-30,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+761,714,105,2025-05-21,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+762,293,101,2025-10-03,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+763,470,105,2025-07-05,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+764,4,105,2025-04-07,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+765,56,104,2025-05-06,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+766,132,104,2025-04-07,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+767,860,102,2025-08-04,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+768,602,102,2025-05-30,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+769,586,104,2025-12-29,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+770,744,102,2025-12-20,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+771,287,104,2025-03-27,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+772,165,105,2025-04-25,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+773,962,103,2025-04-01,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+774,29,104,2025-03-16,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+775,883,103,2025-01-22,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+776,307,101,2025-03-29,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+777,159,103,2025-07-09,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+778,682,105,2025-04-23,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+779,715,103,2025-01-18,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+780,629,102,2025-04-11,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+781,361,102,2025-06-25,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+782,535,104,2025-09-18,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+783,640,101,2025-11-09,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+784,594,103,2025-06-24,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+785,61,105,2025-12-25,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+786,489,102,2025-04-26,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+787,494,101,2025-10-14,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+788,618,103,2025-09-15,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+789,292,104,2025-11-19,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+790,101,103,2025-10-08,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+791,390,103,2025-01-22,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+792,681,102,2025-08-23,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+793,341,102,2025-12-13,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+794,106,101,2025-12-08,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+795,421,102,2025-12-01,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+796,676,104,2025-08-17,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+797,663,105,2025-05-16,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+798,310,104,2025-01-19,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+799,175,103,2025-06-16,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+800,328,103,2025-04-26,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+801,303,102,2025-06-02,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+802,354,102,2025-12-31,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+803,67,103,2025-12-13,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+804,667,101,2025-11-13,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+805,992,101,2025-04-06,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+806,881,104,2025-05-22,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+807,475,101,2025-08-11,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+808,168,105,2025-07-31,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+809,675,101,2025-08-24,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+810,751,101,2025-02-25,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+811,10,103,2025-07-20,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+812,108,101,2025-09-18,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+813,27,103,2025-05-12,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+814,798,101,2025-08-13,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+815,750,103,2025-10-19,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+816,616,102,2025-01-09,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+817,910,103,2025-02-13,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+818,688,103,2025-12-17,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+819,357,103,2025-01-05,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+820,526,104,2025-10-09,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+821,790,104,2025-08-16,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+822,274,101,2025-05-16,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+823,341,104,2025-01-11,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+824,135,104,2025-08-31,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+825,798,102,2025-10-04,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+826,126,101,2025-02-10,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+827,743,104,2025-02-19,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+828,270,101,2025-01-19,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+829,987,103,2025-01-06,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+830,326,103,2025-04-21,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+831,512,101,2025-04-06,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+832,752,101,2025-10-07,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+833,742,102,2025-06-03,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+834,737,101,2025-11-09,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+835,785,102,2025-05-01,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+836,945,105,2025-12-02,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+837,854,105,2025-02-20,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+838,27,105,2025-11-09,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+839,737,105,2025-08-20,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+840,602,102,2025-12-05,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+841,459,103,2025-02-09,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+842,264,105,2025-03-18,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+843,306,103,2025-01-23,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+844,178,104,2025-05-05,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+845,875,104,2025-08-12,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+846,86,101,2025-06-21,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+847,748,102,2025-12-24,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+848,194,101,2025-08-07,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+849,240,104,2025-08-22,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+850,4,105,2025-12-20,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+851,516,105,2025-04-25,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+852,882,102,2025-04-08,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+853,466,105,2025-04-02,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+854,811,104,2025-07-17,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+855,17,101,2025-08-17,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+856,991,103,2025-03-01,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+857,895,104,2025-01-30,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+858,429,105,2025-08-05,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+859,21,105,2025-05-19,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+860,761,105,2025-04-03,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+861,496,102,2025-07-30,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+862,910,102,2025-04-22,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+863,355,101,2025-07-20,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+864,506,104,2025-01-05,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+865,539,101,2025-11-29,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+866,55,105,2025-04-22,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+867,50,105,2025-09-16,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+868,987,103,2025-08-09,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+869,600,105,2025-05-28,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+870,428,101,2025-07-20,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+871,611,105,2025-11-09,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+872,596,101,2025-11-19,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+873,550,102,2025-07-31,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+874,243,102,2025-02-17,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+875,979,101,2025-03-02,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+876,381,101,2025-12-21,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+877,846,104,2025-06-23,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+878,108,103,2025-08-17,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+879,915,102,2025-11-14,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+880,844,105,2025-07-21,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+881,61,102,2025-08-06,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+882,871,103,2025-07-22,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+883,791,103,2025-02-08,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+884,716,104,2025-05-26,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+885,531,101,2025-03-29,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+886,847,101,2025-04-17,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+887,119,101,2025-05-08,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+888,868,102,2025-05-12,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+889,702,105,2025-01-13,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+890,533,105,2025-07-01,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+891,577,101,2025-09-13,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+892,918,105,2025-01-25,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+893,688,104,2025-02-08,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+894,173,104,2025-12-20,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+895,108,101,2025-06-24,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+896,970,101,2025-03-28,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+897,185,105,2025-11-29,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+898,340,105,2025-03-14,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+899,393,105,2025-09-17,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+900,640,105,2025-04-22,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+901,282,103,2025-04-08,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+902,181,102,2025-10-05,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+903,804,103,2025-06-05,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+904,230,104,2025-04-29,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+905,636,101,2025-09-20,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+906,756,104,2025-11-05,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+907,108,105,2025-04-22,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+908,17,101,2025-03-23,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+909,499,105,2025-06-25,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+910,742,101,2025-06-12,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+911,834,104,2025-09-09,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+912,954,105,2025-07-29,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+913,914,104,2025-06-12,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+914,694,102,2025-12-28,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+915,432,103,2025-10-10,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+916,838,103,2025-05-09,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+917,308,103,2025-11-17,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+918,589,105,2025-07-24,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+919,387,104,2025-11-05,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+920,264,103,2025-11-07,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+921,729,104,2025-06-19,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+922,727,102,2025-02-09,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+923,18,104,2025-11-04,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+924,816,103,2025-12-28,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+925,967,101,2025-02-08,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+926,653,102,2025-05-03,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+927,73,102,2025-11-07,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+928,762,103,2025-06-27,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+929,205,104,2025-10-14,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+930,771,103,2025-03-16,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+931,937,103,2025-04-24,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+932,205,105,2025-07-02,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+933,822,101,2025-08-15,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+934,341,103,2025-01-01,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+935,768,103,2025-09-05,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+936,668,102,2025-07-20,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+937,399,101,2025-05-18,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+938,87,103,2025-02-17,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+939,324,104,2025-08-01,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+940,788,102,2025-12-25,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+941,559,103,2025-02-08,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+942,698,103,2025-09-11,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+943,70,103,2025-07-20,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+944,785,101,2025-11-01,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+945,62,101,2025-10-29,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+946,810,102,2025-12-13,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+947,437,102,2025-08-17,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+948,491,104,2025-06-18,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+949,962,104,2025-03-04,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+950,463,103,2025-12-04,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+951,801,102,2025-08-03,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+952,186,105,2025-04-25,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+953,398,102,2025-08-21,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+954,845,103,2025-01-08,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+955,992,105,2025-10-21,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+956,367,103,2025-05-02,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+957,174,102,2025-12-18,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+958,35,103,2025-05-12,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+959,367,105,2025-12-29,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+960,786,101,2025-02-04,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+961,708,105,2025-03-26,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+962,246,105,2025-10-04,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+963,892,105,2025-08-19,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+964,531,102,2025-05-19,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+965,135,105,2025-11-14,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+966,246,105,2025-06-12,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+967,63,102,2025-11-12,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+968,549,101,2025-06-04,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+969,720,105,2025-12-31,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+970,730,104,2025-07-25,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+971,179,104,2025-03-26,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+972,360,104,2025-10-09,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+973,550,101,2025-06-24,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+974,414,102,2025-02-03,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+975,486,101,2025-05-01,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+976,299,101,2025-12-24,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+977,583,101,2025-07-23,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+978,319,104,2025-11-13,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+979,659,104,2025-09-03,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+980,755,101,2025-09-15,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+981,998,102,2025-03-06,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+982,912,105,2025-08-05,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+983,863,104,2025-02-17,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+984,368,104,2025-11-09,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+985,709,102,2025-04-09,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+986,57,101,2025-11-14,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+987,453,102,2025-05-09,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+988,490,101,2025-02-03,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+989,191,102,2025-02-03,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+990,456,101,2025-11-06,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+991,446,104,2025-08-30,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+992,892,101,2025-04-18,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+993,305,103,2025-05-05,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+994,304,102,2025-06-28,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+995,985,103,2025-05-06,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+996,91,101,2025-02-21,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+997,462,103,2025-11-02,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+998,620,103,2025-10-20,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+999,239,101,2025-12-26,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1000,546,102,2025-07-09,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1001,921,103,2025-04-21,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+1002,937,102,2025-07-22,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1003,703,102,2025-08-12,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1004,873,103,2025-12-09,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+1005,520,101,2025-01-16,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1006,803,104,2025-08-18,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1007,28,104,2025-12-30,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1008,595,103,2025-03-17,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1009,92,105,2025-03-31,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+1010,658,103,2025-01-26,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1011,174,101,2025-10-22,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1012,138,101,2025-02-18,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+1013,155,105,2025-11-11,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1014,996,105,2025-01-21,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+1015,974,103,2025-11-15,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+1016,437,101,2025-08-11,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1017,398,105,2025-01-18,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1018,991,101,2025-01-04,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1019,714,103,2025-08-04,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1020,788,102,2025-03-02,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1021,247,104,2025-01-01,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1022,191,101,2025-02-25,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+1023,341,105,2025-11-20,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1024,84,104,2025-11-01,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1025,863,105,2025-12-03,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+1026,300,101,2025-09-08,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1027,583,102,2025-01-10,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1028,310,105,2025-11-21,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+1029,584,101,2025-02-08,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1030,775,101,2025-06-24,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1031,427,101,2025-11-16,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+1032,373,102,2025-12-02,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+1033,130,101,2025-01-02,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1034,120,103,2025-04-11,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+1035,811,101,2025-07-03,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+1036,763,102,2025-06-07,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1037,880,105,2025-11-28,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1038,819,103,2025-11-02,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1039,565,103,2025-06-15,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+1040,584,102,2025-03-25,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1041,914,104,2025-12-11,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1042,934,105,2025-04-15,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+1043,2,102,2025-09-20,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1044,406,104,2025-09-12,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1045,695,103,2025-03-21,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+1046,341,105,2025-07-13,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1047,194,105,2025-05-14,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+1048,812,105,2025-12-13,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1049,335,105,2025-11-21,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+1050,624,105,2025-01-24,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+1051,483,102,2025-02-12,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+1052,810,105,2025-07-29,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1053,211,101,2025-08-22,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+1054,80,102,2025-05-12,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1055,670,101,2025-05-21,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+1056,567,101,2025-05-05,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1057,900,101,2025-01-02,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+1058,367,103,2025-12-03,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+1059,682,103,2025-09-17,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1060,597,103,2025-12-14,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+1061,255,105,2025-07-17,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+1062,279,103,2025-02-21,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1063,63,101,2025-01-30,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1064,150,105,2025-05-11,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+1065,99,103,2025-09-21,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1066,721,101,2025-11-03,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1067,139,104,2025-02-09,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+1068,423,105,2025-06-02,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1069,66,102,2025-12-30,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+1070,466,105,2025-07-15,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+1071,400,104,2025-05-06,2,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+1072,818,102,2025-07-18,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1073,315,103,2025-07-21,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1074,24,104,2025-05-16,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1075,205,105,2025-12-12,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1076,14,103,2025-11-11,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+1077,943,103,2025-03-24,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1078,237,104,2025-03-20,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+1079,88,101,2025-12-25,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1080,977,101,2025-01-26,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1081,939,103,2025-08-24,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1082,858,101,2025-07-11,3,"App works okay, though UI could be a bit faster.",0.2263,Mixed Positive,0.05 to 1.0
+1083,608,103,2025-07-08,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+1084,642,103,2025-03-13,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+1085,565,103,2025-03-14,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+1086,659,102,2025-10-18,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1087,159,105,2025-02-08,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1088,394,103,2025-02-24,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1089,150,101,2025-06-09,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1090,114,102,2025-02-24,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+1091,382,102,2025-02-01,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+1092,67,102,2025-01-09,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+1093,289,104,2025-06-04,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1094,255,104,2025-11-25,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1095,381,103,2025-12-06,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1096,913,104,2025-08-31,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+1097,759,103,2025-10-16,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1098,485,105,2025-10-26,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1099,713,102,2025-06-29,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1100,799,103,2025-02-09,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+1101,459,104,2025-05-29,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1102,718,104,2025-12-28,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1103,519,101,2025-01-21,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1104,290,104,2025-06-10,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+1105,132,101,2025-02-18,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+1106,997,101,2025-05-25,2,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+1107,743,102,2025-05-01,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1108,566,101,2025-06-05,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+1109,973,101,2025-08-09,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1110,483,103,2025-12-14,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+1111,41,104,2025-02-28,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+1112,594,103,2025-02-04,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1113,559,104,2025-03-07,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+1114,507,101,2025-06-14,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1115,187,104,2025-06-04,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+1116,742,103,2025-06-23,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1117,293,104,2025-10-25,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1118,288,104,2025-11-28,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1119,532,101,2025-07-02,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1120,70,104,2025-09-28,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+1121,62,102,2025-09-07,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1122,175,103,2025-06-07,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1123,210,104,2025-07-19,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1124,552,104,2025-08-23,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+1125,417,101,2025-09-27,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+1126,661,102,2025-06-01,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1127,428,104,2025-09-23,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1128,474,102,2025-12-21,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1129,850,105,2025-02-23,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+1130,292,101,2025-04-20,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1131,896,103,2025-06-25,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1132,827,101,2025-08-24,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1133,453,101,2025-06-08,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1134,216,101,2025-01-11,1,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+1135,951,103,2025-02-23,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+1136,602,102,2025-02-25,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1137,366,104,2025-08-18,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1138,375,103,2025-11-27,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1139,859,101,2025-09-13,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1140,329,102,2025-11-29,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1141,767,103,2025-04-21,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1142,139,102,2025-01-13,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+1143,4,104,2025-05-30,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1144,166,104,2025-06-24,2,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+1145,898,101,2025-05-23,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1146,422,104,2025-04-29,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1147,588,102,2025-03-24,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1148,738,105,2025-04-10,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1149,2,104,2025-06-27,1,Customer support did not respond to my failed transaction ticket.,-0.1531,Negative,-1.0 to -0.05
+1150,644,101,2025-12-11,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1151,533,103,2025-05-20,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1152,257,105,2025-05-16,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+1153,814,102,2025-01-17,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1154,765,101,2025-06-02,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+1155,969,102,2025-02-19,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1156,851,104,2025-06-11,2,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+1157,812,102,2025-10-23,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1158,363,102,2025-02-11,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1159,183,102,2025-01-17,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1160,223,101,2025-12-17,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+1161,170,102,2025-10-15,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1162,612,103,2025-09-17,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1163,301,102,2025-10-04,5,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1164,793,104,2025-12-20,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1165,219,105,2025-09-22,1,KYC document upload failed three times! Very frustrating.,-0.7773,Negative,-1.0 to -0.05
+1166,212,101,2025-12-01,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+1167,155,102,2025-09-29,2,OTP delay during KYC verification made me give up.,-0.3182,Negative,-1.0 to -0.05
+1168,477,104,2025-06-21,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+1169,822,101,2025-07-23,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1170,564,105,2025-07-24,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1171,865,101,2025-03-28,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1172,376,103,2025-11-20,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+1173,202,105,2025-10-20,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1174,906,103,2025-12-10,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+1175,850,101,2025-06-09,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1176,153,105,2025-08-07,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1177,85,105,2025-01-23,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1178,477,101,2025-03-27,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1179,900,101,2025-06-19,1,App crashes when trying to link my bank account.,0.0,Negative,0.0 to 0.049
+1180,847,102,2025-05-02,5,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1181,281,104,2025-12-08,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+1182,828,104,2025-01-05,3,"Good features overall, waiting for more cashback offers.",0.4404,Mixed Positive,0.05 to 1.0
+1183,88,105,2025-10-31,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+1184,403,102,2025-04-01,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1185,73,101,2025-02-09,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1186,185,103,2025-11-05,5,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1187,991,105,2025-02-09,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1188,782,102,2025-03-08,5,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1189,357,102,2025-10-07,3,"Average experience, took some time to understand the investment tab.",0.0,Neutral,0.0 to 0.049
+1190,810,104,2025-07-19,1,Hidden charges on the credit line were not clearly explained.,-0.1921,Negative,-1.0 to -0.05
+1191,497,102,2025-03-23,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1192,920,105,2025-05-01,4,Super fast UPI payments and clean interface!,0.784,Positive,0.05 to 1.0
+1193,574,102,2025-05-01,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1194,206,102,2025-08-30,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1195,116,103,2025-11-21,4,Digital gold SIP is super easy to set up and track.,0.7783,Positive,0.05 to 1.0
+1196,416,104,2025-11-26,4,Customer support resolved my query quickly. Highly recommend!,0.7569,Positive,0.05 to 1.0
+1197,493,105,2025-07-09,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
+1198,51,102,2025-03-15,4,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1199,207,104,2025-12-04,5,"Love the cashback rewards on my credit card, great app.",0.9325,Positive,0.05 to 1.0
+1200,6,105,2025-03-21,4,Zero-balance account opened in 5 minutes. Very smooth experience.,0.0,Positive,0.0 to 0.049
